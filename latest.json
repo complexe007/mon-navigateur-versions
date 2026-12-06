@@ -1,17 +1,17 @@
 {
   "version": "3.6.0",
   "notes": "Mise à jour automatique plus fiable (fenêtre visible, plus de PowerShell) et connexion aux comptes Google.",
-  "sha256": "0f4be9608043c8f4eac1577221d3c6e7b640bea5c356d2ee194c5e77a46c965c",
+  "sha256": "53f59c694e6ce7a22709edc2a549cb86fcd96c68e1d758feb7227c2cd3f0810f",
   "parts": [
     {
       "path": "v3.6.0/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "aeb63ba61fe6e02719e12524c004d9f206d94b37946277a43447df64e2f34b78"
+      "sha256": "1c3edd385506e6729fa63a4919bd7cfdc3c5034f5075dc22f5d700facaa2f2b5"
     },
     {
       "path": "v3.6.0/Mon-Navigateur-Windows.zip.002",
-      "size": 40183520,
-      "sha256": "41e6c773a118246611c80e3b12150d5834158b755ab3500336c09a39cdf63aae"
+      "size": 40183750,
+      "sha256": "8c42b0162c3b5ccb9a161297c183a5af9bc917a35930fe8c1847f973c2acff56"
     }
   ]
 }
