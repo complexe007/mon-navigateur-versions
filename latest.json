@@ -1,17 +1,17 @@
 {
-  "version": "3.9.0",
-  "notes": "Navigation privée : Ctrl+Maj+N ou le bouton à côté du +. Rien n'est gardé après la fermeture du dernier onglet privé.",
-  "sha256": "88123445b9ee317022056ca99ee5b4716bffa24e97cb382bdfabbb0d75b10838",
+  "version": "3.10.0",
+  "notes": "Économie d'énergie : onglets en arrière-plan mis en pause, vidéos cachées arrêtées, et « Voir ce qui consomme » dans les Réglages.",
+  "sha256": "c20e552bd49d6753c4fe43232ce82459a490bf563a1a56e11bf5cd34cb018663",
   "parts": [
     {
-      "path": "v3.9.0/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.10.0/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "c0966eb075940807b44146abf3345c31b5f4190d56be53bd82fcac0d182b4802"
+      "sha256": "9f6ac9c1393e7089f9a06471f68d925239003b818bac90158ae80f21e46b0c28"
     },
     {
-      "path": "v3.9.0/Mon-Navigateur-Windows.zip.002",
-      "size": 40193751,
-      "sha256": "3f107b287fffa22160c134c73a4aeb8f1a542c57a73494327c03193f83e1bfbd"
+      "path": "v3.10.0/Mon-Navigateur-Windows.zip.002",
+      "size": 40196988,
+      "sha256": "8977eb2750d7fc4ca33ae41fae7395d172e94ec992796f2f2470a4e6c71482a2"
     }
   ]
 }
