@@ -1,17 +1,17 @@
 {
-  "version": "3.7.1",
-  "notes": "Correction de la mise à jour automatique (erreur « Invalid package … app.asar »). « Ajouter un compte » Google s'ouvre dans un onglet.",
-  "sha256": "6bff66cc24ff724d4125bcacb3e24ce5c39ae3af68e7e659e6f8f7d5117b9796",
+  "version": "3.8.0",
+  "notes": "Nouveau gestionnaire de téléchargements (Ctrl+J) : progression, pause, reprise, ouvrir le fichier ou le dossier.",
+  "sha256": "031356233ee1205aeac2a6ec803c8fcf3e54c6300a1daf9dacbb894651fec84b",
   "parts": [
     {
-      "path": "v3.7.1/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.8.0/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "6d77b0e12824552e8615c8efa3a29da1e43e00f2e18da64d7ab2e3958ee94ba0"
+      "sha256": "975ab007233ef4fd3588531e0307c2009ea3c5058b4bc391f9d0a16617b56e16"
     },
     {
-      "path": "v3.7.1/Mon-Navigateur-Windows.zip.002",
-      "size": 40184209,
-      "sha256": "17f9e86bd6dee3a153fb2ec08c1129d997d864b02c6a31a5d26f515f77526801"
+      "path": "v3.8.0/Mon-Navigateur-Windows.zip.002",
+      "size": 40191203,
+      "sha256": "64e194399388fc866cc6704c2e7426716b42c7ea005efff624eff0ca8150a94a"
     }
   ]
 }
