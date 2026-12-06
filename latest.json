@@ -1,17 +1,17 @@
 {
-  "version": "3.5.0",
-  "notes": "Connexion aux comptes Google corrigée (« Connexion impossible : ce navigateur pourrait ne pas être sécuritaire »).",
-  "sha256": "bf8972efb6b6f5132b3701960959af3a05c689a84ab6e552a734b974b4a719e5",
+  "version": "3.6.0",
+  "notes": "Mise à jour automatique plus fiable (fenêtre visible, plus de PowerShell) et connexion aux comptes Google.",
+  "sha256": "0f4be9608043c8f4eac1577221d3c6e7b640bea5c356d2ee194c5e77a46c965c",
   "parts": [
     {
-      "path": "v3.5.0/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.6.0/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "c4263862e55adbd73a0edf4d1aaea32c406218a29c560ea85c032de3d8f6d45e"
+      "sha256": "aeb63ba61fe6e02719e12524c004d9f206d94b37946277a43447df64e2f34b78"
     },
     {
-      "path": "v3.5.0/Mon-Navigateur-Windows.zip.002",
-      "size": 40149169,
-      "sha256": "f3e981cbdb32ddb6f86e0a584068aa1c204c27e87d9a82136e2e453603e7c513"
+      "path": "v3.6.0/Mon-Navigateur-Windows.zip.002",
+      "size": 40183520,
+      "sha256": "41e6c773a118246611c80e3b12150d5834158b755ab3500336c09a39cdf63aae"
     }
   ]
 }
