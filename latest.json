@@ -1,17 +1,17 @@
 {
-  "version": "3.7.0",
-  "notes": "« Ajouter un compte » Google s'ouvre maintenant dans un onglet, plus dans une fenêtre à part.",
-  "sha256": "910b5f68e936b6cbbea2eb9b48e8608f832f6c455dbe18d4639a4bbb581e96db",
+  "version": "3.7.1",
+  "notes": "Correction de la mise à jour automatique (erreur « Invalid package … app.asar »). « Ajouter un compte » Google s'ouvre dans un onglet.",
+  "sha256": "6bff66cc24ff724d4125bcacb3e24ce5c39ae3af68e7e659e6f8f7d5117b9796",
   "parts": [
     {
-      "path": "v3.7.0/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.7.1/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "82d51d8e05cae840c06ea05407bed856f714c746aafde73a19e3a1d805d8a484"
+      "sha256": "6d77b0e12824552e8615c8efa3a29da1e43e00f2e18da64d7ab2e3958ee94ba0"
     },
     {
-      "path": "v3.7.0/Mon-Navigateur-Windows.zip.002",
-      "size": 40184084,
-      "sha256": "83eb7530ed80acef602f57acc0582e497083e6b66b0db7c35e490793d7323b86"
+      "path": "v3.7.1/Mon-Navigateur-Windows.zip.002",
+      "size": 40184209,
+      "sha256": "17f9e86bd6dee3a153fb2ec08c1129d997d864b02c6a31a5d26f515f77526801"
     }
   ]
 }
