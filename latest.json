@@ -1,17 +1,17 @@
 {
-  "version": "3.6.0",
-  "notes": "Mise à jour automatique plus fiable (fenêtre visible, plus de PowerShell) et connexion aux comptes Google.",
-  "sha256": "53f59c694e6ce7a22709edc2a549cb86fcd96c68e1d758feb7227c2cd3f0810f",
+  "version": "3.7.0",
+  "notes": "« Ajouter un compte » Google s'ouvre maintenant dans un onglet, plus dans une fenêtre à part.",
+  "sha256": "910b5f68e936b6cbbea2eb9b48e8608f832f6c455dbe18d4639a4bbb581e96db",
   "parts": [
     {
-      "path": "v3.6.0/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.7.0/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "1c3edd385506e6729fa63a4919bd7cfdc3c5034f5075dc22f5d700facaa2f2b5"
+      "sha256": "82d51d8e05cae840c06ea05407bed856f714c746aafde73a19e3a1d805d8a484"
     },
     {
-      "path": "v3.6.0/Mon-Navigateur-Windows.zip.002",
-      "size": 40183750,
-      "sha256": "8c42b0162c3b5ccb9a161297c183a5af9bc917a35930fe8c1847f973c2acff56"
+      "path": "v3.7.0/Mon-Navigateur-Windows.zip.002",
+      "size": 40184084,
+      "sha256": "83eb7530ed80acef602f57acc0582e497083e6b66b0db7c35e490793d7323b86"
     }
   ]
 }
