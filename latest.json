@@ -1,17 +1,17 @@
 {
-  "version": "3.8.1",
-  "notes": "Gestionnaire de téléchargements (Ctrl+J) et installation des mises à jour entièrement refaite.",
-  "sha256": "22e52b8318955d97097aa38d7779bfb885fd85e69b89116b5ffb12d1fd58e5a2",
+  "version": "3.9.0",
+  "notes": "Navigation privée : Ctrl+Maj+N ou le bouton à côté du +. Rien n'est gardé après la fermeture du dernier onglet privé.",
+  "sha256": "88123445b9ee317022056ca99ee5b4716bffa24e97cb382bdfabbb0d75b10838",
   "parts": [
     {
-      "path": "v3.8.1/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.9.0/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "5d00f74f328aad35de3ddf948d15be1eee857d68e64cde44fb6f54e765139ee9"
+      "sha256": "c0966eb075940807b44146abf3345c31b5f4190d56be53bd82fcac0d182b4802"
     },
     {
-      "path": "v3.8.1/Mon-Navigateur-Windows.zip.002",
-      "size": 40191991,
-      "sha256": "76b2fb6c7ce384d50d2368a4073a98078b816d2f8fcafeefeaf620a0cdde188e"
+      "path": "v3.9.0/Mon-Navigateur-Windows.zip.002",
+      "size": 40193751,
+      "sha256": "3f107b287fffa22160c134c73a4aeb8f1a542c57a73494327c03193f83e1bfbd"
     }
   ]
 }
