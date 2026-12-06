@@ -1,17 +1,17 @@
 {
-  "version": "3.4.0",
-  "notes": "Mise à jour automatique, téléchargement pour un autre PC, fenêtres de connexion Google/Apple.",
-  "sha256": "0ba1a1363ee00ac1bef9efda502f4f1e837550e17c90582555ca6391f66afdeb",
+  "version": "3.5.0",
+  "notes": "Connexion aux comptes Google corrigée (« Connexion impossible : ce navigateur pourrait ne pas être sécuritaire »).",
+  "sha256": "bf8972efb6b6f5132b3701960959af3a05c689a84ab6e552a734b974b4a719e5",
   "parts": [
     {
-      "path": "v3.4.0/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.5.0/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "db5cd45d6b90d56af75c24d9561f671e43c1094e1c602c1406a03243dd3e3771"
+      "sha256": "c4263862e55adbd73a0edf4d1aaea32c406218a29c560ea85c032de3d8f6d45e"
     },
     {
-      "path": "v3.4.0/Mon-Navigateur-Windows.zip.002",
-      "size": 40148717,
-      "sha256": "19cca3f252c262665b0863fc87ce5b78f429b3e2459d64246475efa3b99f123a"
+      "path": "v3.5.0/Mon-Navigateur-Windows.zip.002",
+      "size": 40149169,
+      "sha256": "f3e981cbdb32ddb6f86e0a584068aa1c204c27e87d9a82136e2e453603e7c513"
     }
   ]
 }
