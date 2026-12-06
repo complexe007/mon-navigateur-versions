@@ -1,17 +1,17 @@
 {
-  "version": "3.8.0",
-  "notes": "Nouveau gestionnaire de téléchargements (Ctrl+J) : progression, pause, reprise, ouvrir le fichier ou le dossier.",
-  "sha256": "031356233ee1205aeac2a6ec803c8fcf3e54c6300a1daf9dacbb894651fec84b",
+  "version": "3.8.1",
+  "notes": "Gestionnaire de téléchargements (Ctrl+J) et installation des mises à jour entièrement refaite.",
+  "sha256": "22e52b8318955d97097aa38d7779bfb885fd85e69b89116b5ffb12d1fd58e5a2",
   "parts": [
     {
-      "path": "v3.8.0/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.8.1/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "975ab007233ef4fd3588531e0307c2009ea3c5058b4bc391f9d0a16617b56e16"
+      "sha256": "5d00f74f328aad35de3ddf948d15be1eee857d68e64cde44fb6f54e765139ee9"
     },
     {
-      "path": "v3.8.0/Mon-Navigateur-Windows.zip.002",
-      "size": 40191203,
-      "sha256": "64e194399388fc866cc6704c2e7426716b42c7ea005efff624eff0ca8150a94a"
+      "path": "v3.8.1/Mon-Navigateur-Windows.zip.002",
+      "size": 40191991,
+      "sha256": "76b2fb6c7ce384d50d2368a4073a98078b816d2f8fcafeefeaf620a0cdde188e"
     }
   ]
 }
