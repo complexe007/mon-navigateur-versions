@@ -1,0 +1,118 @@
+{
+  "versions": [
+    {
+      "version": "3.11.1",
+      "date": "2026-12-06",
+      "commit": "1ea0e3582b0e2b44a3071f0a127658c0b66d2fd8",
+      "notes": "« Emporter sur un autre PC » : le code de tes mots de passe est maintenant demandé directement quand tu crées le fichier.",
+      "sha256": "f0882d4fb1c4abead33fea18439e1c0f73d835df40d204df9f1acbdcc3698ff8",
+      "parts": [
+        {
+          "path": "v3.11.1/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "d8d9343b8985e2c785cac003f6fe22b57a1638ed8ab292b71fb736ee5f9488a3"
+        },
+        {
+          "path": "v3.11.1/Mon-Navigateur-Windows.zip.002",
+          "size": 40219656,
+          "sha256": "005036dc5e07d21ba33359fcc22aa2697a2afccbfd88753ce18c064212387db3"
+        }
+      ]
+    },
+    {
+      "version": "3.11.0",
+      "date": "2026-12-06",
+      "commit": "1246d6f57bc3b108a2e7f909db40a8755d22e047",
+      "notes": "Nouveau dans les Réglages : « Emporter sur un autre PC » crée un fichier ZIP avec le navigateur et tes données (mots de passe protégés par un code).",
+      "sha256": "9dcd2760c54a9fabf58bac9132d965b2e33398f201fcb5b408faabf29be104ff",
+      "parts": [
+        {
+          "path": "v3.11.0/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "33a7b606c99fe783bfcc0b6ef93fdc28b3c3ba8c876fb62595d54f1491b40f1b"
+        },
+        {
+          "path": "v3.11.0/Mon-Navigateur-Windows.zip.002",
+          "size": 40219540,
+          "sha256": "da0e04035e299b6e986308806212a6d5268869e0154d4d339c61788ab8911ae6"
+        }
+      ]
+    },
+    {
+      "version": "3.10.0",
+      "date": "2026-12-06",
+      "commit": "c759815d0ad2c25ba03617daa74b7dd96bbe59ff",
+      "notes": "Économie d'énergie : onglets en arrière-plan mis en pause, vidéos cachées arrêtées, et « Voir ce qui consomme » dans les Réglages.",
+      "sha256": "c20e552bd49d6753c4fe43232ce82459a490bf563a1a56e11bf5cd34cb018663",
+      "parts": [
+        {
+          "path": "v3.10.0/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "9f6ac9c1393e7089f9a06471f68d925239003b818bac90158ae80f21e46b0c28"
+        },
+        {
+          "path": "v3.10.0/Mon-Navigateur-Windows.zip.002",
+          "size": 40196988,
+          "sha256": "8977eb2750d7fc4ca33ae41fae7395d172e94ec992796f2f2470a4e6c71482a2"
+        }
+      ]
+    },
+    {
+      "version": "3.9.0",
+      "date": "2026-12-06",
+      "commit": "9ade3a9fcbbd2b6821b07f0bb2619a5a1cc571bf",
+      "notes": "Navigation privée : Ctrl+Maj+N ou le bouton à côté du +. Rien n'est gardé après la fermeture du dernier onglet privé.",
+      "sha256": "88123445b9ee317022056ca99ee5b4716bffa24e97cb382bdfabbb0d75b10838",
+      "parts": [
+        {
+          "path": "v3.9.0/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "c0966eb075940807b44146abf3345c31b5f4190d56be53bd82fcac0d182b4802"
+        },
+        {
+          "path": "v3.9.0/Mon-Navigateur-Windows.zip.002",
+          "size": 40193751,
+          "sha256": "3f107b287fffa22160c134c73a4aeb8f1a542c57a73494327c03193f83e1bfbd"
+        }
+      ]
+    },
+    {
+      "version": "3.8.1",
+      "date": "2026-12-06",
+      "commit": "7f24ff86cb8b8f166c1dee049f6f4d66027c2578",
+      "notes": "Gestionnaire de téléchargements (Ctrl+J) et installation des mises à jour entièrement refaite.",
+      "sha256": "22e52b8318955d97097aa38d7779bfb885fd85e69b89116b5ffb12d1fd58e5a2",
+      "parts": [
+        {
+          "path": "v3.8.1/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "5d00f74f328aad35de3ddf948d15be1eee857d68e64cde44fb6f54e765139ee9"
+        },
+        {
+          "path": "v3.8.1/Mon-Navigateur-Windows.zip.002",
+          "size": 40191991,
+          "sha256": "76b2fb6c7ce384d50d2368a4073a98078b816d2f8fcafeefeaf620a0cdde188e"
+        }
+      ]
+    },
+    {
+      "version": "3.8.0",
+      "date": "2026-12-06",
+      "commit": "3abc9a24c02350e2afb560eb74efb4d434793fec",
+      "notes": "Nouveau gestionnaire de téléchargements (Ctrl+J) : progression, pause, reprise, ouvrir le fichier ou le dossier.",
+      "sha256": "031356233ee1205aeac2a6ec803c8fcf3e54c6300a1daf9dacbb894651fec84b",
+      "parts": [
+        {
+          "path": "v3.8.0/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "975ab007233ef4fd3588531e0307c2009ea3c5058b4bc391f9d0a16617b56e16"
+        },
+        {
+          "path": "v3.8.0/Mon-Navigateur-Windows.zip.002",
+          "size": 40191203,
+          "sha256": "64e194399388fc866cc6704c2e7426716b42c7ea005efff624eff0ca8150a94a"
+        }
+      ]
+    }
+  ]
+}

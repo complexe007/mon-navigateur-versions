@@ -1,17 +1,17 @@
 {
-  "version": "3.11.1",
-  "notes": "« Emporter sur un autre PC » : le code de tes mots de passe est maintenant demandé directement quand tu crées le fichier.",
-  "sha256": "f0882d4fb1c4abead33fea18439e1c0f73d835df40d204df9f1acbdcc3698ff8",
+  "version": "3.12.0",
+  "notes": "Nouveau dans les Réglages : « Revenir à une version précédente » pour réinstaller une ancienne version si la nouvelle a un problème.",
+  "sha256": "e9319ad7c67595fa1455d22a019e9c9d6e57637290e66c0f5bd26e35bd121988",
   "parts": [
     {
-      "path": "v3.11.1/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.12.0/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "d8d9343b8985e2c785cac003f6fe22b57a1638ed8ab292b71fb736ee5f9488a3"
+      "sha256": "80518b0d214811da1b08ff9b77ce1fac140f9ac97fe6234347ed16e40345c71a"
     },
     {
-      "path": "v3.11.1/Mon-Navigateur-Windows.zip.002",
-      "size": 40219656,
-      "sha256": "005036dc5e07d21ba33359fcc22aa2697a2afccbfd88753ce18c064212387db3"
+      "path": "v3.12.0/Mon-Navigateur-Windows.zip.002",
+      "size": 40221294,
+      "sha256": "401472d41379bd58d3d7364d24a74979d71436d2666be3c9190af0ad8333dd5a"
     }
   ]
 }
