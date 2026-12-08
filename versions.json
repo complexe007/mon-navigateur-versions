@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.12.0",
+      "date": "2026-12-07",
+      "commit": "d079c2dc02f0cfa94274064918ea0472621229b5",
+      "notes": "Nouveau dans les Réglages : « Revenir à une version précédente » pour réinstaller une ancienne version si la nouvelle a un problème.",
+      "sha256": "e9319ad7c67595fa1455d22a019e9c9d6e57637290e66c0f5bd26e35bd121988",
+      "parts": [
+        {
+          "path": "v3.12.0/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "80518b0d214811da1b08ff9b77ce1fac140f9ac97fe6234347ed16e40345c71a"
+        },
+        {
+          "path": "v3.12.0/Mon-Navigateur-Windows.zip.002",
+          "size": 40221294,
+          "sha256": "401472d41379bd58d3d7364d24a74979d71436d2666be3c9190af0ad8333dd5a"
+        }
+      ]
+    },
+    {
       "version": "3.11.1",
       "date": "2026-12-06",
       "commit": "1ea0e3582b0e2b44a3071f0a127658c0b66d2fd8",
@@ -92,25 +111,6 @@
           "path": "v3.8.1/Mon-Navigateur-Windows.zip.002",
           "size": 40191991,
           "sha256": "76b2fb6c7ce384d50d2368a4073a98078b816d2f8fcafeefeaf620a0cdde188e"
-        }
-      ]
-    },
-    {
-      "version": "3.8.0",
-      "date": "2026-12-06",
-      "commit": "3abc9a24c02350e2afb560eb74efb4d434793fec",
-      "notes": "Nouveau gestionnaire de téléchargements (Ctrl+J) : progression, pause, reprise, ouvrir le fichier ou le dossier.",
-      "sha256": "031356233ee1205aeac2a6ec803c8fcf3e54c6300a1daf9dacbb894651fec84b",
-      "parts": [
-        {
-          "path": "v3.8.0/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "975ab007233ef4fd3588531e0307c2009ea3c5058b4bc391f9d0a16617b56e16"
-        },
-        {
-          "path": "v3.8.0/Mon-Navigateur-Windows.zip.002",
-          "size": 40191203,
-          "sha256": "64e194399388fc866cc6704c2e7426716b42c7ea005efff624eff0ca8150a94a"
         }
       ]
     }

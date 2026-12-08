@@ -1,17 +1,17 @@
 {
-  "version": "3.12.0",
-  "notes": "Nouveau dans les Réglages : « Revenir à une version précédente » pour réinstaller une ancienne version si la nouvelle a un problème.",
-  "sha256": "e9319ad7c67595fa1455d22a019e9c9d6e57637290e66c0f5bd26e35bd121988",
+  "version": "3.12.1",
+  "notes": "Correction : Facebook affichait « Une erreur s'est produite ». Le bloqueur de pubs et l'arrêt automatique des vidéos ne touchent plus Facebook et Messenger.",
+  "sha256": "f0e1e26d4a1b5b4864fafd2273a52dc65e615a3fb27845ae55643707d1f44788",
   "parts": [
     {
-      "path": "v3.12.0/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.12.1/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "80518b0d214811da1b08ff9b77ce1fac140f9ac97fe6234347ed16e40345c71a"
+      "sha256": "e09f70470af9a54d231efcf6ecbcb29d2f42c185c502b2509ddefd8d63c5f041"
     },
     {
-      "path": "v3.12.0/Mon-Navigateur-Windows.zip.002",
-      "size": 40221294,
-      "sha256": "401472d41379bd58d3d7364d24a74979d71436d2666be3c9190af0ad8333dd5a"
+      "path": "v3.12.1/Mon-Navigateur-Windows.zip.002",
+      "size": 40221662,
+      "sha256": "add28d318a0abfc0860bed5667c0d108ed50d890cc8f132b1208cb3fcceaa395"
     }
   ]
 }
