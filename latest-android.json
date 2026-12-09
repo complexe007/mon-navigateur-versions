@@ -1,8 +1,8 @@
 {
-  "version": "1.2.2",
-  "versionCode": 5,
-  "notes": "Le QR code « Installer sur un autre appareil » mène maintenant à sosreparation.net/android.",
-  "size": 3851211,
-  "sha256": "e9a927c781ff8552ab5053a6e1c87285f2dd5dbb12a0b2e3dcfdba2b22cf3830",
-  "path": "android/v1.2.2/Mon-Navigateur.apk"
+  "version": "1.2.3",
+  "versionCode": 6,
+  "notes": "La synchronisation passe maintenant par ton propre site, sosreparation.net. Tu restes connecté, rien à refaire.",
+  "size": 3851203,
+  "sha256": "60d17397dd1a10c072f565e189450533cda08ed1daa568862d4aae2e6131ce63",
+  "path": "android/v1.2.3/Mon-Navigateur.apk"
 }
