@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.2",
+      "date": "2026-12-09",
+      "commit": "bcc65446de2532116747a32a311538a9d850e5c9",
+      "notes": "Le QR code « Installer sur mon téléphone » mène maintenant à sosreparation.net/android.",
+      "sha256": "65185ba965aca3cddec848d5e55ff050dc0d00555721f855c5d581f977e31c50",
+      "parts": [
+        {
+          "path": "v3.15.2/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "2d5dbda057b135fea20dc6309fd9f26d5b7304954f9c3fd4ecfc296ee13e693d"
+        },
+        {
+          "path": "v3.15.2/Mon-Navigateur-Windows.zip.002",
+          "size": 40624417,
+          "sha256": "17a05eb3fa829c0448fb1fa9c46e3de028e1c73a9f226a668e7f26b092029bcf"
+        }
+      ]
+    },
+    {
       "version": "3.15.1",
       "date": "2026-12-09",
       "commit": "3a4b92890493df1af81e295ef1f95b8bdd6aceec",
@@ -92,25 +111,6 @@
           "path": "v3.13.1/Mon-Navigateur-Windows.zip.002",
           "size": 40229628,
           "sha256": "9952f70a1ecccdf8f93e7c8d44ce4a43e57c7aa9e7e46a3b8cad05005f37ce5c"
-        }
-      ]
-    },
-    {
-      "version": "3.13.0",
-      "date": "2026-12-09",
-      "commit": "48ea8fbfb9894a2c30c3852895c8bba18ef8b25f",
-      "notes": "Nouveau : synchronisation chiffrée (Réglages > Synchronisation). Retrouve tes mots de passe, liens et groupes d'onglets sur tes autres appareils.",
-      "sha256": "b0e96c860dc7e75e03ee836e9742b2470d498819d3f9fdbcbabcbbf52e46ae8a",
-      "parts": [
-        {
-          "path": "v3.13.0/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "35d43bf39af3ee08f36833c6f413044d049d9157ad7f51972426f1ca3c2212ba"
-        },
-        {
-          "path": "v3.13.0/Mon-Navigateur-Windows.zip.002",
-          "size": 40229531,
-          "sha256": "0a4be155c88a8995cd848128494412c4fe75e18c245e4c8e8f5f6c83615f4fd0"
         }
       ]
     }

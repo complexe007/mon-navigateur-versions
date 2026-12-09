@@ -1,17 +1,17 @@
 {
-  "version": "3.15.2",
-  "notes": "Le QR code « Installer sur mon téléphone » mène maintenant à sosreparation.net/android.",
-  "sha256": "65185ba965aca3cddec848d5e55ff050dc0d00555721f855c5d581f977e31c50",
+  "version": "3.15.3",
+  "notes": "La synchronisation passe maintenant par ton propre site, sosreparation.net. Tu restes connecté, rien à refaire.",
+  "sha256": "fc87f237b0f3accfe795cacec87de6da8256f2658aa07e29579e3da381e348b2",
   "parts": [
     {
-      "path": "v3.15.2/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.3/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "2d5dbda057b135fea20dc6309fd9f26d5b7304954f9c3fd4ecfc296ee13e693d"
+      "sha256": "4e8cbabc4adea7e87cfac480911d4e640f182da67d25beff554adadaa0c5e3f2"
     },
     {
-      "path": "v3.15.2/Mon-Navigateur-Windows.zip.002",
-      "size": 40624417,
-      "sha256": "17a05eb3fa829c0448fb1fa9c46e3de028e1c73a9f226a668e7f26b092029bcf"
+      "path": "v3.15.3/Mon-Navigateur-Windows.zip.002",
+      "size": 40624401,
+      "sha256": "d3be3b56f7a4ba42d2740a25e77e0f2f5201d2a61571d1bb32d324963486bf60"
     }
   ]
 }
