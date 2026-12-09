@@ -1,17 +1,17 @@
 {
-  "version": "3.13.0",
-  "notes": "Nouveau : synchronisation chiffrée (Réglages > Synchronisation). Retrouve tes mots de passe, liens et groupes d'onglets sur tes autres appareils.",
-  "sha256": "b0e96c860dc7e75e03ee836e9742b2470d498819d3f9fdbcbabcbbf52e46ae8a",
+  "version": "3.13.1",
+  "notes": "Synchronisation plus légère avec Mon Navigateur pour Android (le coffre n'est plus renvoyé toutes les minutes).",
+  "sha256": "c20bfcdbe4d7f11b05d5b3f7fae1f7d5e1544a3789a3630e8aaf60568e625b1c",
   "parts": [
     {
-      "path": "v3.13.0/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.13.1/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "35d43bf39af3ee08f36833c6f413044d049d9157ad7f51972426f1ca3c2212ba"
+      "sha256": "c2f44d3f20908bfbb07bda6974ee2bdbb3531df8ea4cd1aec0074cb509be4fdf"
     },
     {
-      "path": "v3.13.0/Mon-Navigateur-Windows.zip.002",
-      "size": 40229531,
-      "sha256": "0a4be155c88a8995cd848128494412c4fe75e18c245e4c8e8f5f6c83615f4fd0"
+      "path": "v3.13.1/Mon-Navigateur-Windows.zip.002",
+      "size": 40229628,
+      "sha256": "9952f70a1ecccdf8f93e7c8d44ce4a43e57c7aa9e7e46a3b8cad05005f37ce5c"
     }
   ]
 }

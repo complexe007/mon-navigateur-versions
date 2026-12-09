@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.13.0",
+      "date": "2026-12-09",
+      "commit": "48ea8fbfb9894a2c30c3852895c8bba18ef8b25f",
+      "notes": "Nouveau : synchronisation chiffrée (Réglages > Synchronisation). Retrouve tes mots de passe, liens et groupes d'onglets sur tes autres appareils.",
+      "sha256": "b0e96c860dc7e75e03ee836e9742b2470d498819d3f9fdbcbabcbbf52e46ae8a",
+      "parts": [
+        {
+          "path": "v3.13.0/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "35d43bf39af3ee08f36833c6f413044d049d9157ad7f51972426f1ca3c2212ba"
+        },
+        {
+          "path": "v3.13.0/Mon-Navigateur-Windows.zip.002",
+          "size": 40229531,
+          "sha256": "0a4be155c88a8995cd848128494412c4fe75e18c245e4c8e8f5f6c83615f4fd0"
+        }
+      ]
+    },
+    {
       "version": "3.12.1",
       "date": "2026-12-08",
       "commit": "1d672c422cbe377b374745b0514365c6d9198fdb",
@@ -92,25 +111,6 @@
           "path": "v3.10.0/Mon-Navigateur-Windows.zip.002",
           "size": 40196988,
           "sha256": "8977eb2750d7fc4ca33ae41fae7395d172e94ec992796f2f2470a4e6c71482a2"
-        }
-      ]
-    },
-    {
-      "version": "3.9.0",
-      "date": "2026-12-06",
-      "commit": "9ade3a9fcbbd2b6821b07f0bb2619a5a1cc571bf",
-      "notes": "Navigation privée : Ctrl+Maj+N ou le bouton à côté du +. Rien n'est gardé après la fermeture du dernier onglet privé.",
-      "sha256": "88123445b9ee317022056ca99ee5b4716bffa24e97cb382bdfabbb0d75b10838",
-      "parts": [
-        {
-          "path": "v3.9.0/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "c0966eb075940807b44146abf3345c31b5f4190d56be53bd82fcac0d182b4802"
-        },
-        {
-          "path": "v3.9.0/Mon-Navigateur-Windows.zip.002",
-          "size": 40193751,
-          "sha256": "3f107b287fffa22160c134c73a4aeb8f1a542c57a73494327c03193f83e1bfbd"
         }
       ]
     }
