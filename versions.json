@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.14.0",
+      "date": "2026-12-09",
+      "commit": "9574313c66bcc30b42798ae50f2272a52d4c201a",
+      "notes": "Nouveau : Réglages > Synchronisation > « Installer sur mon téléphone » affiche un QR code pour installer Mon Navigateur sur Android.",
+      "sha256": "4e8bfe117fc6814075b21f86b9586f17e33d4e20af77b9641d7d4be37cf0d5cb",
+      "parts": [
+        {
+          "path": "v3.14.0/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "bf720201cf69ad5573950c2dcb45a1e43aeaa22a70c27a85e0914f3fad00d39c"
+        },
+        {
+          "path": "v3.14.0/Mon-Navigateur-Windows.zip.002",
+          "size": 40623958,
+          "sha256": "31c89e624a6f78e801bb3be690fb8d16648c21766c981d2c8b4d16024a8449bc"
+        }
+      ]
+    },
+    {
       "version": "3.13.1",
       "date": "2026-12-09",
       "commit": "f7c7878ca192f7b219545bd11a92ec7238162e8b",
@@ -92,25 +111,6 @@
           "path": "v3.11.1/Mon-Navigateur-Windows.zip.002",
           "size": 40219656,
           "sha256": "005036dc5e07d21ba33359fcc22aa2697a2afccbfd88753ce18c064212387db3"
-        }
-      ]
-    },
-    {
-      "version": "3.11.0",
-      "date": "2026-12-06",
-      "commit": "1246d6f57bc3b108a2e7f909db40a8755d22e047",
-      "notes": "Nouveau dans les Réglages : « Emporter sur un autre PC » crée un fichier ZIP avec le navigateur et tes données (mots de passe protégés par un code).",
-      "sha256": "9dcd2760c54a9fabf58bac9132d965b2e33398f201fcb5b408faabf29be104ff",
-      "parts": [
-        {
-          "path": "v3.11.0/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "33a7b606c99fe783bfcc0b6ef93fdc28b3c3ba8c876fb62595d54f1491b40f1b"
-        },
-        {
-          "path": "v3.11.0/Mon-Navigateur-Windows.zip.002",
-          "size": 40219540,
-          "sha256": "da0e04035e299b6e986308806212a6d5268869e0154d4d339c61788ab8911ae6"
         }
       ]
     }

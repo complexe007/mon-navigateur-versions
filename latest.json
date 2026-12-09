@@ -1,17 +1,17 @@
 {
-  "version": "3.14.0",
-  "notes": "Nouveau : Réglages > Synchronisation > « Installer sur mon téléphone » affiche un QR code pour installer Mon Navigateur sur Android.",
-  "sha256": "4e8bfe117fc6814075b21f86b9586f17e33d4e20af77b9641d7d4be37cf0d5cb",
+  "version": "3.14.1",
+  "notes": "Correction : le champ « Adresse e-mail » de la synchronisation est maintenant sombre comme les autres.",
+  "sha256": "2d826f62a161a1b24fe3384202e404d9792023a710b2454f0fcfefceca7a2929",
   "parts": [
     {
-      "path": "v3.14.0/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.14.1/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "bf720201cf69ad5573950c2dcb45a1e43aeaa22a70c27a85e0914f3fad00d39c"
+      "sha256": "567a8e140954a957a3a6249ada54b55a289012317a5f3fb5672d4c8f237f806c"
     },
     {
-      "path": "v3.14.0/Mon-Navigateur-Windows.zip.002",
-      "size": 40623958,
-      "sha256": "31c89e624a6f78e801bb3be690fb8d16648c21766c981d2c8b4d16024a8449bc"
+      "path": "v3.14.1/Mon-Navigateur-Windows.zip.002",
+      "size": 40623966,
+      "sha256": "6296d1c0313602c83da438af80136d673140e6438eba1adee5f502e7dd609168"
     }
   ]
 }
