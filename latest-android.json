@@ -1,8 +1,8 @@
 {
-  "version": "1.1.0",
-  "versionCode": 2,
-  "notes": "Nouveau : Réglages > « Mise à jour automatique ». Quand c'est activé, les nouvelles versions s'installent toutes seules (15 secondes pour dire « Pas maintenant »).",
-  "size": 3804295,
-  "sha256": "d6c9b38cc21c3029d4341859d92a27f6f43816388df4fd6fe98a9aa39cc083c3",
-  "path": "android/v1.1.0/Mon-Navigateur.apk"
+  "version": "1.2.0",
+  "versionCode": 3,
+  "notes": "Nouveau : Réglages > « Installer sur un autre appareil », avec un QR code et l'adresse exe-file-question.vercel.app/android à partager.",
+  "size": 3841947,
+  "sha256": "0a170045bb88e47a2f1091c6b4128a41b96d776ad749fa16aebb841af3d4dd10",
+  "path": "android/v1.2.0/Mon-Navigateur.apk"
 }
