@@ -1,17 +1,17 @@
 {
-  "version": "3.14.1",
-  "notes": "Correction : le champ « Adresse e-mail » de la synchronisation est maintenant sombre comme les autres.",
-  "sha256": "2d826f62a161a1b24fe3384202e404d9792023a710b2454f0fcfefceca7a2929",
+  "version": "3.15.0",
+  "notes": "Nouveau : Réglages > Mises à jour > « Mise à jour automatique ». Quand c'est activé, les nouvelles versions s'installent toutes seules (15 secondes pour dire « Pas maintenant »).",
+  "sha256": "e531b8685072ca94a3ea89e243d26d5e6aeea621c043c412c5b44a19db05c6be",
   "parts": [
     {
-      "path": "v3.14.1/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.0/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "567a8e140954a957a3a6249ada54b55a289012317a5f3fb5672d4c8f237f806c"
+      "sha256": "5eafdc64707eb32638974fdc2188cfefd25e15711fc256f267f744cfe5ada05f"
     },
     {
-      "path": "v3.14.1/Mon-Navigateur-Windows.zip.002",
-      "size": 40623966,
-      "sha256": "6296d1c0313602c83da438af80136d673140e6438eba1adee5f502e7dd609168"
+      "path": "v3.15.0/Mon-Navigateur-Windows.zip.002",
+      "size": 40624363,
+      "sha256": "e5ffa464833cd88304b26bd5291eacc935f8bfbc003edfb7ce5a7b1938f15cc6"
     }
   ]
 }

@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.14.1",
+      "date": "2026-12-09",
+      "commit": "b50f104d292d4225eda319d1e98384f0e68172e8",
+      "notes": "Correction : le champ « Adresse e-mail » de la synchronisation est maintenant sombre comme les autres.",
+      "sha256": "2d826f62a161a1b24fe3384202e404d9792023a710b2454f0fcfefceca7a2929",
+      "parts": [
+        {
+          "path": "v3.14.1/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "567a8e140954a957a3a6249ada54b55a289012317a5f3fb5672d4c8f237f806c"
+        },
+        {
+          "path": "v3.14.1/Mon-Navigateur-Windows.zip.002",
+          "size": 40623966,
+          "sha256": "6296d1c0313602c83da438af80136d673140e6438eba1adee5f502e7dd609168"
+        }
+      ]
+    },
+    {
       "version": "3.14.0",
       "date": "2026-12-09",
       "commit": "9574313c66bcc30b42798ae50f2272a52d4c201a",
@@ -92,25 +111,6 @@
           "path": "v3.12.0/Mon-Navigateur-Windows.zip.002",
           "size": 40221294,
           "sha256": "401472d41379bd58d3d7364d24a74979d71436d2666be3c9190af0ad8333dd5a"
-        }
-      ]
-    },
-    {
-      "version": "3.11.1",
-      "date": "2026-12-06",
-      "commit": "1ea0e3582b0e2b44a3071f0a127658c0b66d2fd8",
-      "notes": "« Emporter sur un autre PC » : le code de tes mots de passe est maintenant demandé directement quand tu crées le fichier.",
-      "sha256": "f0882d4fb1c4abead33fea18439e1c0f73d835df40d204df9f1acbdcc3698ff8",
-      "parts": [
-        {
-          "path": "v3.11.1/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "d8d9343b8985e2c785cac003f6fe22b57a1638ed8ab292b71fb736ee5f9488a3"
-        },
-        {
-          "path": "v3.11.1/Mon-Navigateur-Windows.zip.002",
-          "size": 40219656,
-          "sha256": "005036dc5e07d21ba33359fcc22aa2697a2afccbfd88753ce18c064212387db3"
         }
       ]
     }
