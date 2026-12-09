@@ -1,8 +1,8 @@
 {
-  "version": "1.2.0",
-  "versionCode": 3,
-  "notes": "Nouveau : Réglages > « Installer sur un autre appareil », avec un QR code et l'adresse exe-file-question.vercel.app/android à partager.",
-  "size": 3841947,
-  "sha256": "0a170045bb88e47a2f1091c6b4128a41b96d776ad749fa16aebb841af3d4dd10",
-  "path": "android/v1.2.0/Mon-Navigateur.apk"
+  "version": "1.2.1",
+  "versionCode": 4,
+  "notes": "Correction : les boutons « Télécharger » des sites qui créent le fichier eux-mêmes (comme v0) marchent maintenant. Le fichier arrive dans Téléchargements.",
+  "size": 3851251,
+  "sha256": "d8264a765c087c39120a7bec2deaf235124c088d0ad4b26719a73cc22b7f9c8b",
+  "path": "android/v1.2.1/Mon-Navigateur.apk"
 }
