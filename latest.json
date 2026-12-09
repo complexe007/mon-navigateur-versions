@@ -1,17 +1,17 @@
 {
-  "version": "3.13.1",
-  "notes": "Synchronisation plus légère avec Mon Navigateur pour Android (le coffre n'est plus renvoyé toutes les minutes).",
-  "sha256": "c20bfcdbe4d7f11b05d5b3f7fae1f7d5e1544a3789a3630e8aaf60568e625b1c",
+  "version": "3.14.0",
+  "notes": "Nouveau : Réglages > Synchronisation > « Installer sur mon téléphone » affiche un QR code pour installer Mon Navigateur sur Android.",
+  "sha256": "4e8bfe117fc6814075b21f86b9586f17e33d4e20af77b9641d7d4be37cf0d5cb",
   "parts": [
     {
-      "path": "v3.13.1/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.14.0/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "c2f44d3f20908bfbb07bda6974ee2bdbb3531df8ea4cd1aec0074cb509be4fdf"
+      "sha256": "bf720201cf69ad5573950c2dcb45a1e43aeaa22a70c27a85e0914f3fad00d39c"
     },
     {
-      "path": "v3.13.1/Mon-Navigateur-Windows.zip.002",
-      "size": 40229628,
-      "sha256": "9952f70a1ecccdf8f93e7c8d44ce4a43e57c7aa9e7e46a3b8cad05005f37ce5c"
+      "path": "v3.14.0/Mon-Navigateur-Windows.zip.002",
+      "size": 40623958,
+      "sha256": "31c89e624a6f78e801bb3be690fb8d16648c21766c981d2c8b4d16024a8449bc"
     }
   ]
 }

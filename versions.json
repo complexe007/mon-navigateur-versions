@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.13.1",
+      "date": "2026-12-09",
+      "commit": "f7c7878ca192f7b219545bd11a92ec7238162e8b",
+      "notes": "Synchronisation plus légère avec Mon Navigateur pour Android (le coffre n'est plus renvoyé toutes les minutes).",
+      "sha256": "c20bfcdbe4d7f11b05d5b3f7fae1f7d5e1544a3789a3630e8aaf60568e625b1c",
+      "parts": [
+        {
+          "path": "v3.13.1/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "c2f44d3f20908bfbb07bda6974ee2bdbb3531df8ea4cd1aec0074cb509be4fdf"
+        },
+        {
+          "path": "v3.13.1/Mon-Navigateur-Windows.zip.002",
+          "size": 40229628,
+          "sha256": "9952f70a1ecccdf8f93e7c8d44ce4a43e57c7aa9e7e46a3b8cad05005f37ce5c"
+        }
+      ]
+    },
+    {
       "version": "3.13.0",
       "date": "2026-12-09",
       "commit": "48ea8fbfb9894a2c30c3852895c8bba18ef8b25f",
@@ -92,25 +111,6 @@
           "path": "v3.11.0/Mon-Navigateur-Windows.zip.002",
           "size": 40219540,
           "sha256": "da0e04035e299b6e986308806212a6d5268869e0154d4d339c61788ab8911ae6"
-        }
-      ]
-    },
-    {
-      "version": "3.10.0",
-      "date": "2026-12-06",
-      "commit": "c759815d0ad2c25ba03617daa74b7dd96bbe59ff",
-      "notes": "Économie d'énergie : onglets en arrière-plan mis en pause, vidéos cachées arrêtées, et « Voir ce qui consomme » dans les Réglages.",
-      "sha256": "c20e552bd49d6753c4fe43232ce82459a490bf563a1a56e11bf5cd34cb018663",
-      "parts": [
-        {
-          "path": "v3.10.0/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "9f6ac9c1393e7089f9a06471f68d925239003b818bac90158ae80f21e46b0c28"
-        },
-        {
-          "path": "v3.10.0/Mon-Navigateur-Windows.zip.002",
-          "size": 40196988,
-          "sha256": "8977eb2750d7fc4ca33ae41fae7395d172e94ec992796f2f2470a4e6c71482a2"
         }
       ]
     }
