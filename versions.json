@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.0",
+      "date": "2026-12-09",
+      "commit": "0570979ccc0454e3d6e8b097e311770996e77fa4",
+      "notes": "Nouveau : Réglages > Mises à jour > « Mise à jour automatique ». Quand c'est activé, les nouvelles versions s'installent toutes seules (15 secondes pour dire « Pas maintenant »).",
+      "sha256": "e531b8685072ca94a3ea89e243d26d5e6aeea621c043c412c5b44a19db05c6be",
+      "parts": [
+        {
+          "path": "v3.15.0/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "5eafdc64707eb32638974fdc2188cfefd25e15711fc256f267f744cfe5ada05f"
+        },
+        {
+          "path": "v3.15.0/Mon-Navigateur-Windows.zip.002",
+          "size": 40624363,
+          "sha256": "e5ffa464833cd88304b26bd5291eacc935f8bfbc003edfb7ce5a7b1938f15cc6"
+        }
+      ]
+    },
+    {
       "version": "3.14.1",
       "date": "2026-12-09",
       "commit": "b50f104d292d4225eda319d1e98384f0e68172e8",
@@ -92,25 +111,6 @@
           "path": "v3.12.1/Mon-Navigateur-Windows.zip.002",
           "size": 40221662,
           "sha256": "add28d318a0abfc0860bed5667c0d108ed50d890cc8f132b1208cb3fcceaa395"
-        }
-      ]
-    },
-    {
-      "version": "3.12.0",
-      "date": "2026-12-07",
-      "commit": "d079c2dc02f0cfa94274064918ea0472621229b5",
-      "notes": "Nouveau dans les Réglages : « Revenir à une version précédente » pour réinstaller une ancienne version si la nouvelle a un problème.",
-      "sha256": "e9319ad7c67595fa1455d22a019e9c9d6e57637290e66c0f5bd26e35bd121988",
-      "parts": [
-        {
-          "path": "v3.12.0/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "80518b0d214811da1b08ff9b77ce1fac140f9ac97fe6234347ed16e40345c71a"
-        },
-        {
-          "path": "v3.12.0/Mon-Navigateur-Windows.zip.002",
-          "size": 40221294,
-          "sha256": "401472d41379bd58d3d7364d24a74979d71436d2666be3c9190af0ad8333dd5a"
         }
       ]
     }
