@@ -1,17 +1,17 @@
 {
-  "version": "3.15.1",
-  "notes": "Le QR code « Installer sur mon téléphone » utilise maintenant l'adresse courte exe-file-question.vercel.app/android, toujours à jour.",
-  "sha256": "1b5e53a9b0ce70b6d4a4d13e19131013410bcbded1b915d46a4cce5c6f4409cc",
+  "version": "3.15.2",
+  "notes": "Le QR code « Installer sur mon téléphone » mène maintenant à sosreparation.net/android.",
+  "sha256": "65185ba965aca3cddec848d5e55ff050dc0d00555721f855c5d581f977e31c50",
   "parts": [
     {
-      "path": "v3.15.1/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.2/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "8a81544c642e4da7d4bd33efc1c5c51d903806ce406124f5a80306353283e062"
+      "sha256": "2d5dbda057b135fea20dc6309fd9f26d5b7304954f9c3fd4ecfc296ee13e693d"
     },
     {
-      "path": "v3.15.1/Mon-Navigateur-Windows.zip.002",
-      "size": 40624485,
-      "sha256": "420b7976405da2bc9fc403b12a08e9478ed76c98e42cc5c0e485fdb334ebce6f"
+      "path": "v3.15.2/Mon-Navigateur-Windows.zip.002",
+      "size": 40624417,
+      "sha256": "17a05eb3fa829c0448fb1fa9c46e3de028e1c73a9f226a668e7f26b092029bcf"
     }
   ]
 }
