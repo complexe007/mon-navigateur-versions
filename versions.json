@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.12.1",
+      "date": "2026-12-08",
+      "commit": "1d672c422cbe377b374745b0514365c6d9198fdb",
+      "notes": "Correction : Facebook affichait « Une erreur s'est produite ». Le bloqueur de pubs et l'arrêt automatique des vidéos ne touchent plus Facebook et Messenger.",
+      "sha256": "f0e1e26d4a1b5b4864fafd2273a52dc65e615a3fb27845ae55643707d1f44788",
+      "parts": [
+        {
+          "path": "v3.12.1/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "e09f70470af9a54d231efcf6ecbcb29d2f42c185c502b2509ddefd8d63c5f041"
+        },
+        {
+          "path": "v3.12.1/Mon-Navigateur-Windows.zip.002",
+          "size": 40221662,
+          "sha256": "add28d318a0abfc0860bed5667c0d108ed50d890cc8f132b1208cb3fcceaa395"
+        }
+      ]
+    },
+    {
       "version": "3.12.0",
       "date": "2026-12-07",
       "commit": "d079c2dc02f0cfa94274064918ea0472621229b5",
@@ -92,25 +111,6 @@
           "path": "v3.9.0/Mon-Navigateur-Windows.zip.002",
           "size": 40193751,
           "sha256": "3f107b287fffa22160c134c73a4aeb8f1a542c57a73494327c03193f83e1bfbd"
-        }
-      ]
-    },
-    {
-      "version": "3.8.1",
-      "date": "2026-12-06",
-      "commit": "7f24ff86cb8b8f166c1dee049f6f4d66027c2578",
-      "notes": "Gestionnaire de téléchargements (Ctrl+J) et installation des mises à jour entièrement refaite.",
-      "sha256": "22e52b8318955d97097aa38d7779bfb885fd85e69b89116b5ffb12d1fd58e5a2",
-      "parts": [
-        {
-          "path": "v3.8.1/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "5d00f74f328aad35de3ddf948d15be1eee857d68e64cde44fb6f54e765139ee9"
-        },
-        {
-          "path": "v3.8.1/Mon-Navigateur-Windows.zip.002",
-          "size": 40191991,
-          "sha256": "76b2fb6c7ce384d50d2368a4073a98078b816d2f8fcafeefeaf620a0cdde188e"
         }
       ]
     }
