@@ -1,8 +1,8 @@
 {
-  "version": "1.2.5",
-  "versionCode": 8,
-  "notes": "Les pages s'ouvrent en version ordinateur, et tes mots de passe du PC sont reconnus aussi sur les sites mobiles (m.facebook.com…).",
-  "size": 3859927,
-  "sha256": "ff3b6c797f5beaa96dae06db741511ccd0234f6a5dc528870dcc4753235159d1",
-  "path": "android/v1.2.5/Mon-Navigateur.apk"
+  "version": "1.2.6",
+  "versionCode": 9,
+  "notes": "La version ordinateur ne fait plus échouer les vérifications Cloudflare.",
+  "size": 3859903,
+  "sha256": "da322da6c8e153c459b34740baf322dea9edaeeb8f136bd27892523a233e8273",
+  "path": "android/v1.2.6/Mon-Navigateur.apk"
 }
