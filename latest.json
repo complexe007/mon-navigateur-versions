@@ -1,17 +1,17 @@
 {
-  "version": "3.15.3",
-  "notes": "La synchronisation passe maintenant par ton propre site, sosreparation.net. Tu restes connecté, rien à refaire.",
-  "sha256": "fc87f237b0f3accfe795cacec87de6da8256f2658aa07e29579e3da381e348b2",
+  "version": "3.15.4",
+  "notes": "Chaque onglet a maintenant son X pour le fermer, pas seulement l'onglet affiché.",
+  "sha256": "dea5924a5ec0cef4da1cb2f595c9842368dd6bba2ed144f54f4aa5d32e6ee967",
   "parts": [
     {
-      "path": "v3.15.3/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.4/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "4e8cbabc4adea7e87cfac480911d4e640f182da67d25beff554adadaa0c5e3f2"
+      "sha256": "9538da0e6e8e6dfdd0fbf4075e254e9b020ff0f4c97f149a1e5996134f3a4aca"
     },
     {
-      "path": "v3.15.3/Mon-Navigateur-Windows.zip.002",
-      "size": 40624401,
-      "sha256": "d3be3b56f7a4ba42d2740a25e77e0f2f5201d2a61571d1bb32d324963486bf60"
+      "path": "v3.15.4/Mon-Navigateur-Windows.zip.002",
+      "size": 40624394,
+      "sha256": "883e75c2f2dd55fd8699cb01d0fc92c8fc72bbeedebf50477bd66f57cba0a84d"
     }
   ]
 }

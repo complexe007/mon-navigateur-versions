@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.3",
+      "date": "2026-12-09",
+      "commit": "776e942f942930928ff857c3fbdaf20d53011761",
+      "notes": "La synchronisation passe maintenant par ton propre site, sosreparation.net. Tu restes connecté, rien à refaire.",
+      "sha256": "fc87f237b0f3accfe795cacec87de6da8256f2658aa07e29579e3da381e348b2",
+      "parts": [
+        {
+          "path": "v3.15.3/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "4e8cbabc4adea7e87cfac480911d4e640f182da67d25beff554adadaa0c5e3f2"
+        },
+        {
+          "path": "v3.15.3/Mon-Navigateur-Windows.zip.002",
+          "size": 40624401,
+          "sha256": "d3be3b56f7a4ba42d2740a25e77e0f2f5201d2a61571d1bb32d324963486bf60"
+        }
+      ]
+    },
+    {
       "version": "3.15.2",
       "date": "2026-12-09",
       "commit": "bcc65446de2532116747a32a311538a9d850e5c9",
@@ -92,25 +111,6 @@
           "path": "v3.14.0/Mon-Navigateur-Windows.zip.002",
           "size": 40623958,
           "sha256": "31c89e624a6f78e801bb3be690fb8d16648c21766c981d2c8b4d16024a8449bc"
-        }
-      ]
-    },
-    {
-      "version": "3.13.1",
-      "date": "2026-12-09",
-      "commit": "f7c7878ca192f7b219545bd11a92ec7238162e8b",
-      "notes": "Synchronisation plus légère avec Mon Navigateur pour Android (le coffre n'est plus renvoyé toutes les minutes).",
-      "sha256": "c20bfcdbe4d7f11b05d5b3f7fae1f7d5e1544a3789a3630e8aaf60568e625b1c",
-      "parts": [
-        {
-          "path": "v3.13.1/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "c2f44d3f20908bfbb07bda6974ee2bdbb3531df8ea4cd1aec0074cb509be4fdf"
-        },
-        {
-          "path": "v3.13.1/Mon-Navigateur-Windows.zip.002",
-          "size": 40229628,
-          "sha256": "9952f70a1ecccdf8f93e7c8d44ce4a43e57c7aa9e7e46a3b8cad05005f37ce5c"
         }
       ]
     }
