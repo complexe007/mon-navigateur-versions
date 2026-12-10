@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.4",
+      "date": "2026-12-10",
+      "commit": "2cb49df5a9624abeb5ff8b24feac130d459fb02e",
+      "notes": "Chaque onglet a maintenant son X pour le fermer, pas seulement l'onglet affiché.",
+      "sha256": "dea5924a5ec0cef4da1cb2f595c9842368dd6bba2ed144f54f4aa5d32e6ee967",
+      "parts": [
+        {
+          "path": "v3.15.4/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "9538da0e6e8e6dfdd0fbf4075e254e9b020ff0f4c97f149a1e5996134f3a4aca"
+        },
+        {
+          "path": "v3.15.4/Mon-Navigateur-Windows.zip.002",
+          "size": 40624394,
+          "sha256": "883e75c2f2dd55fd8699cb01d0fc92c8fc72bbeedebf50477bd66f57cba0a84d"
+        }
+      ]
+    },
+    {
       "version": "3.15.3",
       "date": "2026-12-09",
       "commit": "776e942f942930928ff857c3fbdaf20d53011761",
@@ -92,25 +111,6 @@
           "path": "v3.14.1/Mon-Navigateur-Windows.zip.002",
           "size": 40623966,
           "sha256": "6296d1c0313602c83da438af80136d673140e6438eba1adee5f502e7dd609168"
-        }
-      ]
-    },
-    {
-      "version": "3.14.0",
-      "date": "2026-12-09",
-      "commit": "9574313c66bcc30b42798ae50f2272a52d4c201a",
-      "notes": "Nouveau : Réglages > Synchronisation > « Installer sur mon téléphone » affiche un QR code pour installer Mon Navigateur sur Android.",
-      "sha256": "4e8bfe117fc6814075b21f86b9586f17e33d4e20af77b9641d7d4be37cf0d5cb",
-      "parts": [
-        {
-          "path": "v3.14.0/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "bf720201cf69ad5573950c2dcb45a1e43aeaa22a70c27a85e0914f3fad00d39c"
-        },
-        {
-          "path": "v3.14.0/Mon-Navigateur-Windows.zip.002",
-          "size": 40623958,
-          "sha256": "31c89e624a6f78e801bb3be690fb8d16648c21766c981d2c8b4d16024a8449bc"
         }
       ]
     }
