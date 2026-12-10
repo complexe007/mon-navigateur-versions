@@ -1,8 +1,8 @@
 {
-  "version": "1.2.8",
-  "versionCode": 11,
-  "notes": "Les sites avec une vérification Cloudflare se rechargent tout seuls en mode naturel pour la réussir.",
-  "size": 3860971,
-  "sha256": "43012fd684850f79441efb3a109d8c74244cfdc2baca68c4e19c63a227520ba8",
-  "path": "android/v1.2.8/Mon-Navigateur.apk"
+  "version": "1.2.9",
+  "versionCode": 12,
+  "notes": "Les sites en http:// (sans cadenas) s'ouvrent maintenant, comme dans Chrome.",
+  "size": 3860999,
+  "sha256": "e5680497bab2fb65ba2062e018194320132f7635706bc6468167caa018fc2b5c",
+  "path": "android/v1.2.9/Mon-Navigateur.apk"
 }
