@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.5",
+      "date": "2026-12-10",
+      "commit": "4d009402c3791c65f7f1c07e12a37c21811dad11",
+      "notes": "Un clic à côté d'une fenêtre (Réglages, Historique, Mots de passe…) la ferme, comme Annuler.",
+      "sha256": "03f886ad46432f3a169247f352ad1c7560fe1ad0ba32cb9509cec27be5ebed11",
+      "parts": [
+        {
+          "path": "v3.15.5/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "df29beec245d26b346904386f5df816da23066cff603232e5c3f50c1a527d4fb"
+        },
+        {
+          "path": "v3.15.5/Mon-Navigateur-Windows.zip.002",
+          "size": 40624693,
+          "sha256": "7a1b36b00dfbc696d7c4d10816f07887710b35439607c6eba52b980b0faf7683"
+        }
+      ]
+    },
+    {
       "version": "3.15.4",
       "date": "2026-12-10",
       "commit": "2cb49df5a9624abeb5ff8b24feac130d459fb02e",
@@ -92,25 +111,6 @@
           "path": "v3.15.0/Mon-Navigateur-Windows.zip.002",
           "size": 40624363,
           "sha256": "e5ffa464833cd88304b26bd5291eacc935f8bfbc003edfb7ce5a7b1938f15cc6"
-        }
-      ]
-    },
-    {
-      "version": "3.14.1",
-      "date": "2026-12-09",
-      "commit": "b50f104d292d4225eda319d1e98384f0e68172e8",
-      "notes": "Correction : le champ « Adresse e-mail » de la synchronisation est maintenant sombre comme les autres.",
-      "sha256": "2d826f62a161a1b24fe3384202e404d9792023a710b2454f0fcfefceca7a2929",
-      "parts": [
-        {
-          "path": "v3.14.1/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "567a8e140954a957a3a6249ada54b55a289012317a5f3fb5672d4c8f237f806c"
-        },
-        {
-          "path": "v3.14.1/Mon-Navigateur-Windows.zip.002",
-          "size": 40623966,
-          "sha256": "6296d1c0313602c83da438af80136d673140e6438eba1adee5f502e7dd609168"
         }
       ]
     }

@@ -1,17 +1,17 @@
 {
-  "version": "3.15.5",
-  "notes": "Un clic à côté d'une fenêtre (Réglages, Historique, Mots de passe…) la ferme, comme Annuler.",
-  "sha256": "03f886ad46432f3a169247f352ad1c7560fe1ad0ba32cb9509cec27be5ebed11",
+  "version": "3.15.6",
+  "notes": "Les menus Téléchargements et Bloqueur de pubs se ferment quand tu cliques dans la page.",
+  "sha256": "61e4be2583fd5c23a37156e2e6d5093c459adc0190a118a49ad55667c88b6243",
   "parts": [
     {
-      "path": "v3.15.5/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.6/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "df29beec245d26b346904386f5df816da23066cff603232e5c3f50c1a527d4fb"
+      "sha256": "aa8f364d840d0ed66d408035ffd7ad00003395c31a6fe73a3801957bce360daf"
     },
     {
-      "path": "v3.15.5/Mon-Navigateur-Windows.zip.002",
-      "size": 40624693,
-      "sha256": "7a1b36b00dfbc696d7c4d10816f07887710b35439607c6eba52b980b0faf7683"
+      "path": "v3.15.6/Mon-Navigateur-Windows.zip.002",
+      "size": 40624882,
+      "sha256": "15ad72c6c44b86e2025e5030795144209c895be16544170668f4e0fdaff972e3"
     }
   ]
 }
