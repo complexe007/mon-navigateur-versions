@@ -1,8 +1,8 @@
 {
-  "version": "1.2.7",
-  "versionCode": 10,
-  "notes": "Les vérifications Cloudflare et la connexion Google voient maintenant un navigateur sans modifications.",
-  "size": 3859895,
-  "sha256": "9793a2ed926844f336fe54e5257a0e2ca40490b31a5b6eb6be4869a82f019271",
-  "path": "android/v1.2.7/Mon-Navigateur.apk"
+  "version": "1.2.8",
+  "versionCode": 11,
+  "notes": "Les sites avec une vérification Cloudflare se rechargent tout seuls en mode naturel pour la réussir.",
+  "size": 3860971,
+  "sha256": "43012fd684850f79441efb3a109d8c74244cfdc2baca68c4e19c63a227520ba8",
+  "path": "android/v1.2.8/Mon-Navigateur.apk"
 }
