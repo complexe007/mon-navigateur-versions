@@ -1,8 +1,8 @@
 {
-  "version": "1.2.3",
-  "versionCode": 6,
-  "notes": "La synchronisation passe maintenant par ton propre site, sosreparation.net. Tu restes connecté, rien à refaire.",
-  "size": 3851203,
-  "sha256": "60d17397dd1a10c072f565e189450533cda08ed1daa568862d4aae2e6131ce63",
-  "path": "android/v1.2.3/Mon-Navigateur.apk"
+  "version": "1.2.4",
+  "versionCode": 7,
+  "notes": "Nouveau réglage « Toujours en version ordinateur ». La connexion aux comptes Google devrait maintenant être acceptée.",
+  "size": 3858387,
+  "sha256": "842676ea8769a3ee1e253384d5dc5c3831b67a8f8c7356664ff51643b6586801",
+  "path": "android/v1.2.4/Mon-Navigateur.apk"
 }
