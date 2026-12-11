@@ -1,8 +1,8 @@
 {
-  "version": "1.2.14",
-  "versionCode": 17,
-  "notes": "Les dossiers de liens du PC (comme WEB) s'affichent dans « Onglets de mes appareils », PC allumé ou non.",
-  "size": 3866935,
-  "sha256": "0b065037ee8a708ca6d57f01e5e425ab86e18b29d2a4bd8a0fb1ae5e4c37bf4c",
-  "path": "android/v1.2.14/Mon-Navigateur.apk"
+  "version": "1.2.15",
+  "versionCode": 18,
+  "notes": "Poubelle sur chaque mot de passe, barre Android cachée, synchro plus rapide, mises à jour sans confirmation.",
+  "size": 3867835,
+  "sha256": "f8977df4ccbb54cde019dc585a5e7ec98dfba44946003d44a209ebb4d74f3ace",
+  "path": "android/v1.2.15/Mon-Navigateur.apk"
 }
