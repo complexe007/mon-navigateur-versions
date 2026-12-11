@@ -1,8 +1,8 @@
 {
-  "version": "1.2.9",
-  "versionCode": 12,
-  "notes": "Les sites en http:// (sans cadenas) s'ouvrent maintenant, comme dans Chrome.",
-  "size": 3860999,
-  "sha256": "e5680497bab2fb65ba2062e018194320132f7635706bc6468167caa018fc2b5c",
-  "path": "android/v1.2.9/Mon-Navigateur.apk"
+  "version": "1.2.10",
+  "versionCode": 13,
+  "notes": "Les sites qui demandent un identifiant avant d'afficher la page (erreur 401) ouvrent maintenant une fenêtre de connexion, avec tes mots de passe enregistrés.",
+  "size": 3863855,
+  "sha256": "a19b4ef9562813eddae6a6b4af2e6d9b9ee1104454cd14bd14828b6c6dbd392d",
+  "path": "android/v1.2.10/Mon-Navigateur.apk"
 }
