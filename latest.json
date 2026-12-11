@@ -1,17 +1,17 @@
 {
-  "version": "3.15.8",
-  "notes": "Les liens rangés dans un dossier gardent ce dossier sur tous tes appareils.",
-  "sha256": "e34a2b751cac54523c78c42a4e77108c280fb9a6ee0475555b5461a83d477dda",
+  "version": "3.15.9",
+  "notes": "Réparation des dossiers de liens sur tous tes appareils.",
+  "sha256": "c672bf4fd9abdedec993fd69786f3111fcd03a8a2c9590f46b7212a967bd26ab",
   "parts": [
     {
-      "path": "v3.15.8/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.9/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "51194a2fad8ad8db9b71c01625688257fd6ab442d2608ebcdbb82ce592158302"
+      "sha256": "d581fbedec4c7aef560c97291830ea8478a33e45ed7c1cc6a0792cdc8224529a"
     },
     {
-      "path": "v3.15.8/Mon-Navigateur-Windows.zip.002",
-      "size": 40625296,
-      "sha256": "4c3491883d4ab96dae673a7aee660c9662164262478dc29a62d7297f0ffe783a"
+      "path": "v3.15.9/Mon-Navigateur-Windows.zip.002",
+      "size": 40625393,
+      "sha256": "4862f25da36842fb51d985410ac0d63b2ce7ac24d649986509e95e7104f47853"
     }
   ]
 }
