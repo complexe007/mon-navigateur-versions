@@ -1,17 +1,17 @@
 {
-  "version": "3.15.7",
-  "notes": "Mots de passe ouvert depuis un site : seuls les comptes de ce site s'affichent, avec « Voir tous » pour la liste complète.",
-  "sha256": "abfbff564e0b07a27f27b37b14ab6f2096ac46f3cd10e5fdcff59e653b412d82",
+  "version": "3.15.8",
+  "notes": "Les liens rangés dans un dossier gardent ce dossier sur tous tes appareils.",
+  "sha256": "e34a2b751cac54523c78c42a4e77108c280fb9a6ee0475555b5461a83d477dda",
   "parts": [
     {
-      "path": "v3.15.7/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.8/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "39163ef702b29f38516e95c2a261c856bac1a05e59d54c7449ae6f1835b1d435"
+      "sha256": "51194a2fad8ad8db9b71c01625688257fd6ab442d2608ebcdbb82ce592158302"
     },
     {
-      "path": "v3.15.7/Mon-Navigateur-Windows.zip.002",
-      "size": 40625186,
-      "sha256": "fe3a8e9ec94877d40687fc8cc1caebaafe59fe3f7c633230804ab4cce88d2c71"
+      "path": "v3.15.8/Mon-Navigateur-Windows.zip.002",
+      "size": 40625296,
+      "sha256": "4c3491883d4ab96dae673a7aee660c9662164262478dc29a62d7297f0ffe783a"
     }
   ]
 }

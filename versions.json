@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.7",
+      "date": "2026-12-11",
+      "commit": "22dddc5d0dc08652eed2d67083d5bbf8dd3a57e4",
+      "notes": "Mots de passe ouvert depuis un site : seuls les comptes de ce site s'affichent, avec « Voir tous » pour la liste complète.",
+      "sha256": "abfbff564e0b07a27f27b37b14ab6f2096ac46f3cd10e5fdcff59e653b412d82",
+      "parts": [
+        {
+          "path": "v3.15.7/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "39163ef702b29f38516e95c2a261c856bac1a05e59d54c7449ae6f1835b1d435"
+        },
+        {
+          "path": "v3.15.7/Mon-Navigateur-Windows.zip.002",
+          "size": 40625186,
+          "sha256": "fe3a8e9ec94877d40687fc8cc1caebaafe59fe3f7c633230804ab4cce88d2c71"
+        }
+      ]
+    },
+    {
       "version": "3.15.6",
       "date": "2026-12-10",
       "commit": "ec66886cb252c98eb83508d01d661c7b2ff214c2",
@@ -92,25 +111,6 @@
           "path": "v3.15.2/Mon-Navigateur-Windows.zip.002",
           "size": 40624417,
           "sha256": "17a05eb3fa829c0448fb1fa9c46e3de028e1c73a9f226a668e7f26b092029bcf"
-        }
-      ]
-    },
-    {
-      "version": "3.15.1",
-      "date": "2026-12-09",
-      "commit": "3a4b92890493df1af81e295ef1f95b8bdd6aceec",
-      "notes": "Le QR code « Installer sur mon téléphone » utilise maintenant l'adresse courte exe-file-question.vercel.app/android, toujours à jour.",
-      "sha256": "1b5e53a9b0ce70b6d4a4d13e19131013410bcbded1b915d46a4cce5c6f4409cc",
-      "parts": [
-        {
-          "path": "v3.15.1/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "8a81544c642e4da7d4bd33efc1c5c51d903806ce406124f5a80306353283e062"
-        },
-        {
-          "path": "v3.15.1/Mon-Navigateur-Windows.zip.002",
-          "size": 40624485,
-          "sha256": "420b7976405da2bc9fc403b12a08e9478ed76c98e42cc5c0e485fdb334ebce6f"
         }
       ]
     }
