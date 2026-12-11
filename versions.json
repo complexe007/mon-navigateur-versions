@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.10",
+      "date": "2026-12-11",
+      "commit": "741a18d49c7de208e7d7edf88d133a97ebb1598b",
+      "notes": "Le PC envoie une copie de ses dossiers de liens (comme WEB) à tes autres appareils.",
+      "sha256": "03a5f54c07ac1e0ccb0d8cea3d921b9e3476f9bd32accc94a1526c5b4f89d9ef",
+      "parts": [
+        {
+          "path": "v3.15.10/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "00dcf3a7ab4b0db1a36832482f8b4718d70a84ded163592bbe81f79fa4009d8f"
+        },
+        {
+          "path": "v3.15.10/Mon-Navigateur-Windows.zip.002",
+          "size": 40625466,
+          "sha256": "d92d062b880f410cbd181b12f81576a952bc9208d2eb61657e435708251781f8"
+        }
+      ]
+    },
+    {
       "version": "3.15.9",
       "date": "2026-12-11",
       "commit": "29a935e41243b849925207764e3a730ee83c37dc",
@@ -92,25 +111,6 @@
           "path": "v3.15.5/Mon-Navigateur-Windows.zip.002",
           "size": 40624693,
           "sha256": "7a1b36b00dfbc696d7c4d10816f07887710b35439607c6eba52b980b0faf7683"
-        }
-      ]
-    },
-    {
-      "version": "3.15.4",
-      "date": "2026-12-10",
-      "commit": "2cb49df5a9624abeb5ff8b24feac130d459fb02e",
-      "notes": "Chaque onglet a maintenant son X pour le fermer, pas seulement l'onglet affiché.",
-      "sha256": "dea5924a5ec0cef4da1cb2f595c9842368dd6bba2ed144f54f4aa5d32e6ee967",
-      "parts": [
-        {
-          "path": "v3.15.4/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "9538da0e6e8e6dfdd0fbf4075e254e9b020ff0f4c97f149a1e5996134f3a4aca"
-        },
-        {
-          "path": "v3.15.4/Mon-Navigateur-Windows.zip.002",
-          "size": 40624394,
-          "sha256": "883e75c2f2dd55fd8699cb01d0fc92c8fc72bbeedebf50477bd66f57cba0a84d"
         }
       ]
     }

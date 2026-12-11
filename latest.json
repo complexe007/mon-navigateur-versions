@@ -1,17 +1,17 @@
 {
-  "version": "3.15.10",
-  "notes": "Le PC envoie une copie de ses dossiers de liens (comme WEB) à tes autres appareils.",
-  "sha256": "03a5f54c07ac1e0ccb0d8cea3d921b9e3476f9bd32accc94a1526c5b4f89d9ef",
+  "version": "3.15.11",
+  "notes": "Poubelle sur chaque mot de passe, synchro toutes les 30 secondes.",
+  "sha256": "4243748de92fb11f09d8b339804f22b2ebfd90ad2f5b130199cc316f6559bfa0",
   "parts": [
     {
-      "path": "v3.15.10/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.11/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "00dcf3a7ab4b0db1a36832482f8b4718d70a84ded163592bbe81f79fa4009d8f"
+      "sha256": "c34b931857ab54a9163c5b58fee4d511a9cdea92b6c6a246abb24522b36c6a1b"
     },
     {
-      "path": "v3.15.10/Mon-Navigateur-Windows.zip.002",
-      "size": 40625466,
-      "sha256": "d92d062b880f410cbd181b12f81576a952bc9208d2eb61657e435708251781f8"
+      "path": "v3.15.11/Mon-Navigateur-Windows.zip.002",
+      "size": 40625621,
+      "sha256": "32caba0d0e24028768a0c6c8a5d4acfdc67935df7c00161c389eb6ab9016f7fe"
     }
   ]
 }
