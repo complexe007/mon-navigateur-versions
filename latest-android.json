@@ -1,8 +1,8 @@
 {
-  "version": "1.2.12",
-  "versionCode": 15,
-  "notes": "Les liens rangés dans un dossier sur le PC arrivent dans le même dossier sur Android.",
-  "size": 3865559,
-  "sha256": "243eda65a4564373ea2b2bbee4c966f403cb102e4a255b84628f90423e137473",
-  "path": "android/v1.2.12/Mon-Navigateur.apk"
+  "version": "1.2.13",
+  "versionCode": 16,
+  "notes": "Réparation des dossiers de liens venant du PC, et les dossiers vides s'affichent aussi.",
+  "size": 3865699,
+  "sha256": "73e2089f7c8d7c09c36abbc97c49b339db411261cdba79fd6e22f1388135dbb2",
+  "path": "android/v1.2.13/Mon-Navigateur.apk"
 }
