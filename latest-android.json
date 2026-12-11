@@ -1,8 +1,8 @@
 {
-  "version": "1.2.10",
-  "versionCode": 13,
-  "notes": "Les sites qui demandent un identifiant avant d'afficher la page (erreur 401) ouvrent maintenant une fenêtre de connexion, avec tes mots de passe enregistrés.",
-  "size": 3863855,
-  "sha256": "a19b4ef9562813eddae6a6b4af2e6d9b9ee1104454cd14bd14828b6c6dbd392d",
-  "path": "android/v1.2.10/Mon-Navigateur.apk"
+  "version": "1.2.11",
+  "versionCode": 14,
+  "notes": "Mots de passe ouvert depuis un site : seuls les comptes de ce site s'affichent, avec « Voir tous » pour la liste complète.",
+  "size": 3865351,
+  "sha256": "62b9240ec7a13d2981ec5fe1523008ab46df63b9d04df04b4dfd990f633297e6",
+  "path": "android/v1.2.11/Mon-Navigateur.apk"
 }
