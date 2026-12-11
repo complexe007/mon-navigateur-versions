@@ -1,8 +1,8 @@
 {
-  "version": "1.2.11",
-  "versionCode": 14,
-  "notes": "Mots de passe ouvert depuis un site : seuls les comptes de ce site s'affichent, avec « Voir tous » pour la liste complète.",
-  "size": 3865351,
-  "sha256": "62b9240ec7a13d2981ec5fe1523008ab46df63b9d04df04b4dfd990f633297e6",
-  "path": "android/v1.2.11/Mon-Navigateur.apk"
+  "version": "1.2.12",
+  "versionCode": 15,
+  "notes": "Les liens rangés dans un dossier sur le PC arrivent dans le même dossier sur Android.",
+  "size": 3865559,
+  "sha256": "243eda65a4564373ea2b2bbee4c966f403cb102e4a255b84628f90423e137473",
+  "path": "android/v1.2.12/Mon-Navigateur.apk"
 }
