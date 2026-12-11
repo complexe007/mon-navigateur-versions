@@ -1,17 +1,17 @@
 {
-  "version": "3.15.6",
-  "notes": "Les menus Téléchargements et Bloqueur de pubs se ferment quand tu cliques dans la page.",
-  "sha256": "61e4be2583fd5c23a37156e2e6d5093c459adc0190a118a49ad55667c88b6243",
+  "version": "3.15.7",
+  "notes": "Mots de passe ouvert depuis un site : seuls les comptes de ce site s'affichent, avec « Voir tous » pour la liste complète.",
+  "sha256": "abfbff564e0b07a27f27b37b14ab6f2096ac46f3cd10e5fdcff59e653b412d82",
   "parts": [
     {
-      "path": "v3.15.6/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.7/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "aa8f364d840d0ed66d408035ffd7ad00003395c31a6fe73a3801957bce360daf"
+      "sha256": "39163ef702b29f38516e95c2a261c856bac1a05e59d54c7449ae6f1835b1d435"
     },
     {
-      "path": "v3.15.6/Mon-Navigateur-Windows.zip.002",
-      "size": 40624882,
-      "sha256": "15ad72c6c44b86e2025e5030795144209c895be16544170668f4e0fdaff972e3"
+      "path": "v3.15.7/Mon-Navigateur-Windows.zip.002",
+      "size": 40625186,
+      "sha256": "fe3a8e9ec94877d40687fc8cc1caebaafe59fe3f7c633230804ab4cce88d2c71"
     }
   ]
 }
