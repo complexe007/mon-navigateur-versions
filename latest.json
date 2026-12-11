@@ -1,17 +1,17 @@
 {
-  "version": "3.15.9",
-  "notes": "Réparation des dossiers de liens sur tous tes appareils.",
-  "sha256": "c672bf4fd9abdedec993fd69786f3111fcd03a8a2c9590f46b7212a967bd26ab",
+  "version": "3.15.10",
+  "notes": "Le PC envoie une copie de ses dossiers de liens (comme WEB) à tes autres appareils.",
+  "sha256": "03a5f54c07ac1e0ccb0d8cea3d921b9e3476f9bd32accc94a1526c5b4f89d9ef",
   "parts": [
     {
-      "path": "v3.15.9/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.10/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "d581fbedec4c7aef560c97291830ea8478a33e45ed7c1cc6a0792cdc8224529a"
+      "sha256": "00dcf3a7ab4b0db1a36832482f8b4718d70a84ded163592bbe81f79fa4009d8f"
     },
     {
-      "path": "v3.15.9/Mon-Navigateur-Windows.zip.002",
-      "size": 40625393,
-      "sha256": "4862f25da36842fb51d985410ac0d63b2ce7ac24d649986509e95e7104f47853"
+      "path": "v3.15.10/Mon-Navigateur-Windows.zip.002",
+      "size": 40625466,
+      "sha256": "d92d062b880f410cbd181b12f81576a952bc9208d2eb61657e435708251781f8"
     }
   ]
 }
