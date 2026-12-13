@@ -1,8 +1,8 @@
 {
-  "version": "1.2.15",
-  "versionCode": 18,
-  "notes": "Poubelle sur chaque mot de passe, barre Android cachée, synchro plus rapide, mises à jour sans confirmation.",
-  "size": 3867835,
-  "sha256": "f8977df4ccbb54cde019dc585a5e7ec98dfba44946003d44a209ebb4d74f3ace",
-  "path": "android/v1.2.15/Mon-Navigateur.apk"
+  "version": "1.2.16",
+  "versionCode": 19,
+  "notes": "Bouton Remplir dans la liste des mots de passe.",
+  "size": 3874695,
+  "sha256": "dce4b368e167e8039b6fbde33c8d0c072a3b05208f937d7698c514d5e2170dc0",
+  "path": "android/v1.2.16/Mon-Navigateur.apk"
 }
