@@ -1,8 +1,8 @@
 {
-  "version": "1.2.17",
-  "versionCode": 20,
-  "notes": "Alias e-mail : menu ⋮ > Créer un alias e-mail, et Mes alias e-mail.",
-  "size": 3883155,
-  "sha256": "1c233ab568a491fbaf17be3be0dddbd4dd2920ebd8bb3021ffa93581a2f35b0d",
-  "path": "android/v1.2.17/Mon-Navigateur.apk"
+  "version": "1.2.18",
+  "versionCode": 21,
+  "notes": "Réglages > Partager Mon Navigateur : avec ou sans mes données (mots de passe protégés par un code), et Importer mes données.",
+  "size": 3903955,
+  "sha256": "51a0cfdcad7ddc8b5197fa2e3da4e10930adc22e1930e1fa5be9d7d9233f6782",
+  "path": "android/v1.2.18/Mon-Navigateur.apk"
 }
