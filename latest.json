@@ -1,17 +1,17 @@
 {
-  "version": "3.15.15",
-  "notes": "Liste des alias e-mail plus jolie : site en petit, alias en gras, bouton copier rond.",
-  "sha256": "9315a244f0e6ce2e06dc0809a4a9095324d3e4faa3928a2e9fd0f0f4272e6c88",
+  "version": "3.15.16",
+  "notes": "Choix du domaine pour les nouveaux alias e-mail.",
+  "sha256": "494397bc21f051c359088c869a4a9f5ef7439f2b5cdb12684f0070ebfad824f5",
   "parts": [
     {
-      "path": "v3.15.15/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.16/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "c34b931857ab54a9163c5b58fee4d511a9cdea92b6c6a246abb24522b36c6a1b"
+      "sha256": "17abe3e03ecee50bb6407279565bf2cf7d76a7bd3f6bdbc7c4a832acf28baa0f"
     },
     {
-      "path": "v3.15.15/Mon-Navigateur-Windows.zip.002",
-      "size": 40628971,
-      "sha256": "d2ec35221b107cc2c47eeb1928dfea002d11c7d6d5483a008b28969b5f463a19"
+      "path": "v3.15.16/Mon-Navigateur-Windows.zip.002",
+      "size": 40629372,
+      "sha256": "482226d401ef3ceca5bb84d8400cd6b52c60372d3251abee722ff253e5d222d2"
     }
   ]
 }

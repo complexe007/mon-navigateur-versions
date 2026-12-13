@@ -1,8 +1,8 @@
 {
-  "version": "1.2.21",
-  "versionCode": 24,
-  "notes": "Liste des alias e-mail plus jolie : site en petit, alias en gras, bouton copier.",
-  "size": 3911279,
-  "sha256": "705ebe499ba3ae8034a3dd76a37468c4d36e47d17ca2c861d7403b205a810d71",
-  "path": "android/v1.2.21/Mon-Navigateur.apk"
+  "version": "1.2.22",
+  "versionCode": 25,
+  "notes": "Choix du domaine pour les nouveaux alias e-mail.",
+  "size": 3912731,
+  "sha256": "bcbcf45b5c30e538098cf6476d35d9de3f82b94e4fab1635dce1d0e0077339bc",
+  "path": "android/v1.2.22/Mon-Navigateur.apk"
 }
