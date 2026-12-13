@@ -1,17 +1,17 @@
 {
-  "version": "3.15.14",
-  "notes": "Alias e-mail : « Cliquer ici pour mettre votre mail » pour les autres comptes.",
-  "sha256": "53c9d4a0105814708f924eaf3c293634f0ed894e9df78127cd5c35589d6e2b59",
+  "version": "3.15.15",
+  "notes": "Liste des alias e-mail plus jolie : site en petit, alias en gras, bouton copier rond.",
+  "sha256": "9315a244f0e6ce2e06dc0809a4a9095324d3e4faa3928a2e9fd0f0f4272e6c88",
   "parts": [
     {
-      "path": "v3.15.14/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.15/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
       "sha256": "c34b931857ab54a9163c5b58fee4d511a9cdea92b6c6a246abb24522b36c6a1b"
     },
     {
-      "path": "v3.15.14/Mon-Navigateur-Windows.zip.002",
-      "size": 40628617,
-      "sha256": "1e6123bac15aba5a31b8a287da154e6a39ad6c0d22160f85640aaaadc3fc2a38"
+      "path": "v3.15.15/Mon-Navigateur-Windows.zip.002",
+      "size": 40628971,
+      "sha256": "d2ec35221b107cc2c47eeb1928dfea002d11c7d6d5483a008b28969b5f463a19"
     }
   ]
 }

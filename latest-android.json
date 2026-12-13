@@ -1,8 +1,8 @@
 {
-  "version": "1.2.20",
-  "versionCode": 23,
-  "notes": "Alias e-mail : « Cliquer ici pour mettre votre mail » pour les autres comptes.",
-  "size": 3909759,
-  "sha256": "bad0775e7061b7b37ee810e6f0f9b70f12ca3aaeea8f48d08be5c0cd10d79e0a",
-  "path": "android/v1.2.20/Mon-Navigateur.apk"
+  "version": "1.2.21",
+  "versionCode": 24,
+  "notes": "Liste des alias e-mail plus jolie : site en petit, alias en gras, bouton copier.",
+  "size": 3911279,
+  "sha256": "705ebe499ba3ae8034a3dd76a37468c4d36e47d17ca2c861d7403b205a810d71",
+  "path": "android/v1.2.21/Mon-Navigateur.apk"
 }
