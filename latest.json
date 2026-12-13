@@ -1,17 +1,17 @@
 {
-  "version": "3.15.12",
-  "notes": "Alias e-mail : bouton @ dans la barre, pour créer une adresse par site qui arrive dans ton Gmail.",
-  "sha256": "e013ccf02ba8ca8f5c1ff0fd821f4e8c66fd1f921b48f0d2e1b6fa292f6f2099",
+  "version": "3.15.13",
+  "notes": "Alias e-mail pour tous les comptes : chacun met son adresse de réception (vérifiée par un code).",
+  "sha256": "30cf08ab1bfdbe60f83159ee99fa11f1078998423b9ebcc8d0fc0201fa10da17",
   "parts": [
     {
-      "path": "v3.15.12/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.13/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "37c25b21ce604fa8a5730da9ac44545cd4eafb6fa9fd81bb4879e730a3ac86e4"
+      "sha256": "c34b931857ab54a9163c5b58fee4d511a9cdea92b6c6a246abb24522b36c6a1b"
     },
     {
-      "path": "v3.15.12/Mon-Navigateur-Windows.zip.002",
-      "size": 40668387,
-      "sha256": "b3f08abee905970f8e376480acbe5d7252c7fe3eef851fa00d5fa5cdc848a8a9"
+      "path": "v3.15.13/Mon-Navigateur-Windows.zip.002",
+      "size": 40628587,
+      "sha256": "57643e14d6cd1d91baa521088f596e1b14eb84ab49fff4fafcc571d6c345629f"
     }
   ]
 }
