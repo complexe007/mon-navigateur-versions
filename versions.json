@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.13",
+      "date": "2026-12-13",
+      "commit": "6e0af6089df1d708ca9b14fd6a4fb0d89fcac9e5",
+      "notes": "Alias e-mail pour tous les comptes : chacun met son adresse de réception (vérifiée par un code).",
+      "sha256": "30cf08ab1bfdbe60f83159ee99fa11f1078998423b9ebcc8d0fc0201fa10da17",
+      "parts": [
+        {
+          "path": "v3.15.13/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "c34b931857ab54a9163c5b58fee4d511a9cdea92b6c6a246abb24522b36c6a1b"
+        },
+        {
+          "path": "v3.15.13/Mon-Navigateur-Windows.zip.002",
+          "size": 40628587,
+          "sha256": "57643e14d6cd1d91baa521088f596e1b14eb84ab49fff4fafcc571d6c345629f"
+        }
+      ]
+    },
+    {
       "version": "3.15.12",
       "date": "2026-12-13",
       "commit": "b0098300c158bc2c029839f36da29141f681dc1f",
@@ -92,25 +111,6 @@
           "path": "v3.15.8/Mon-Navigateur-Windows.zip.002",
           "size": 40625296,
           "sha256": "4c3491883d4ab96dae673a7aee660c9662164262478dc29a62d7297f0ffe783a"
-        }
-      ]
-    },
-    {
-      "version": "3.15.7",
-      "date": "2026-12-11",
-      "commit": "22dddc5d0dc08652eed2d67083d5bbf8dd3a57e4",
-      "notes": "Mots de passe ouvert depuis un site : seuls les comptes de ce site s'affichent, avec « Voir tous » pour la liste complète.",
-      "sha256": "abfbff564e0b07a27f27b37b14ab6f2096ac46f3cd10e5fdcff59e653b412d82",
-      "parts": [
-        {
-          "path": "v3.15.7/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "39163ef702b29f38516e95c2a261c856bac1a05e59d54c7449ae6f1835b1d435"
-        },
-        {
-          "path": "v3.15.7/Mon-Navigateur-Windows.zip.002",
-          "size": 40625186,
-          "sha256": "fe3a8e9ec94877d40687fc8cc1caebaafe59fe3f7c633230804ab4cce88d2c71"
         }
       ]
     }

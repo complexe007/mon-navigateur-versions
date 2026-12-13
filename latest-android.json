@@ -1,8 +1,8 @@
 {
-  "version": "1.2.19",
-  "versionCode": 22,
-  "notes": "Alias e-mail pour tous les comptes : chacun met son adresse de réception (vérifiée par un code).",
-  "size": 3909723,
-  "sha256": "ac3e9386ec6df31bf5074300eecb9d8694e813457b645cde9a3869f271a55c14",
-  "path": "android/v1.2.19/Mon-Navigateur.apk"
+  "version": "1.2.20",
+  "versionCode": 23,
+  "notes": "Alias e-mail : « Cliquer ici pour mettre votre mail » pour les autres comptes.",
+  "size": 3909759,
+  "sha256": "bad0775e7061b7b37ee810e6f0f9b70f12ca3aaeea8f48d08be5c0cd10d79e0a",
+  "path": "android/v1.2.20/Mon-Navigateur.apk"
 }

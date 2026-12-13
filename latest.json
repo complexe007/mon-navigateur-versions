@@ -1,17 +1,17 @@
 {
-  "version": "3.15.13",
-  "notes": "Alias e-mail pour tous les comptes : chacun met son adresse de réception (vérifiée par un code).",
-  "sha256": "30cf08ab1bfdbe60f83159ee99fa11f1078998423b9ebcc8d0fc0201fa10da17",
+  "version": "3.15.14",
+  "notes": "Alias e-mail : « Cliquer ici pour mettre votre mail » pour les autres comptes.",
+  "sha256": "53c9d4a0105814708f924eaf3c293634f0ed894e9df78127cd5c35589d6e2b59",
   "parts": [
     {
-      "path": "v3.15.13/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.14/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
       "sha256": "c34b931857ab54a9163c5b58fee4d511a9cdea92b6c6a246abb24522b36c6a1b"
     },
     {
-      "path": "v3.15.13/Mon-Navigateur-Windows.zip.002",
-      "size": 40628587,
-      "sha256": "57643e14d6cd1d91baa521088f596e1b14eb84ab49fff4fafcc571d6c345629f"
+      "path": "v3.15.14/Mon-Navigateur-Windows.zip.002",
+      "size": 40628617,
+      "sha256": "1e6123bac15aba5a31b8a287da154e6a39ad6c0d22160f85640aaaadc3fc2a38"
     }
   ]
 }
