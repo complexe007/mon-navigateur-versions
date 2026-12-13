@@ -1,8 +1,8 @@
 {
-  "version": "1.2.16",
-  "versionCode": 19,
-  "notes": "Bouton Remplir dans la liste des mots de passe.",
-  "size": 3874695,
-  "sha256": "dce4b368e167e8039b6fbde33c8d0c072a3b05208f937d7698c514d5e2170dc0",
-  "path": "android/v1.2.16/Mon-Navigateur.apk"
+  "version": "1.2.17",
+  "versionCode": 20,
+  "notes": "Alias e-mail : menu ⋮ > Créer un alias e-mail, et Mes alias e-mail.",
+  "size": 3883155,
+  "sha256": "1c233ab568a491fbaf17be3be0dddbd4dd2920ebd8bb3021ffa93581a2f35b0d",
+  "path": "android/v1.2.17/Mon-Navigateur.apk"
 }
