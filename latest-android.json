@@ -1,8 +1,8 @@
 {
-  "version": "1.2.22",
-  "versionCode": 25,
-  "notes": "Choix du domaine pour les nouveaux alias e-mail.",
-  "size": 3912731,
-  "sha256": "bcbcf45b5c30e538098cf6476d35d9de3f82b94e4fab1635dce1d0e0077339bc",
-  "path": "android/v1.2.22/Mon-Navigateur.apk"
+  "version": "1.2.23",
+  "versionCode": 26,
+  "notes": "Suppression des alias e-mail en .com réparée.",
+  "size": 3912719,
+  "sha256": "03ad3bb972a356359d2a19b43dc3cde0790f40f693a4fcc2b822b820e23b2b82",
+  "path": "android/v1.2.23/Mon-Navigateur.apk"
 }
