@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.19",
+      "date": "2026-12-14",
+      "commit": "9234b569f9d5ad847cb9b64b67a7ff9dcb89d930",
+      "notes": "L'onglet ouvert est maintenant bien visible : barre bleue en haut, fond bleuté et titre en gras.",
+      "sha256": "31047015a2f738aace27b7ba2ba26f473b8db0c639aebc210d79d91e54ba8133",
+      "parts": [
+        {
+          "path": "v3.15.19/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "aa88749a12a7925c46621d7eb0698f41e773d2720fdf2be3d83f413add770af0"
+        },
+        {
+          "path": "v3.15.19/Mon-Navigateur-Windows.zip.002",
+          "size": 41143372,
+          "sha256": "08b5c7311daf9e33a3e615ee3e07aee14a55f573ad13e319cbb2e0a2b1a610b8"
+        }
+      ]
+    },
+    {
       "version": "3.15.18",
       "date": "2026-12-14",
       "commit": "163e26453521d71f8ad339d323664215129addbc",
@@ -92,25 +111,6 @@
           "path": "v3.15.14/Mon-Navigateur-Windows.zip.002",
           "size": 40628617,
           "sha256": "1e6123bac15aba5a31b8a287da154e6a39ad6c0d22160f85640aaaadc3fc2a38"
-        }
-      ]
-    },
-    {
-      "version": "3.15.13",
-      "date": "2026-12-13",
-      "commit": "6e0af6089df1d708ca9b14fd6a4fb0d89fcac9e5",
-      "notes": "Alias e-mail pour tous les comptes : chacun met son adresse de réception (vérifiée par un code).",
-      "sha256": "30cf08ab1bfdbe60f83159ee99fa11f1078998423b9ebcc8d0fc0201fa10da17",
-      "parts": [
-        {
-          "path": "v3.15.13/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "c34b931857ab54a9163c5b58fee4d511a9cdea92b6c6a246abb24522b36c6a1b"
-        },
-        {
-          "path": "v3.15.13/Mon-Navigateur-Windows.zip.002",
-          "size": 40628587,
-          "sha256": "57643e14d6cd1d91baa521088f596e1b14eb84ab49fff4fafcc571d6c345629f"
         }
       ]
     }

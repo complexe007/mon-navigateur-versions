@@ -1,17 +1,17 @@
 {
-  "version": "3.15.19",
-  "notes": "L'onglet ouvert est maintenant bien visible : barre bleue en haut, fond bleuté et titre en gras.",
-  "sha256": "31047015a2f738aace27b7ba2ba26f473b8db0c639aebc210d79d91e54ba8133",
+  "version": "3.15.20",
+  "notes": "L'onglet ouvert a maintenant un cadre bleu, même dans un groupe et même quand les onglets sont tout petits.",
+  "sha256": "2a6af9f207db452ea9baee821382886d098ee0d24c5d0e11be1fced62aec871f",
   "parts": [
     {
-      "path": "v3.15.19/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.20/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "aa88749a12a7925c46621d7eb0698f41e773d2720fdf2be3d83f413add770af0"
+      "sha256": "f61321c2bee2e56d33d0320503489e5f3dcab3b0e653aafdccdfac1909123351"
     },
     {
-      "path": "v3.15.19/Mon-Navigateur-Windows.zip.002",
-      "size": 41143372,
-      "sha256": "08b5c7311daf9e33a3e615ee3e07aee14a55f573ad13e319cbb2e0a2b1a610b8"
+      "path": "v3.15.20/Mon-Navigateur-Windows.zip.002",
+      "size": 41143408,
+      "sha256": "3db81c402e6907282a9c4f92c0480cc6190f512a54c2ff636ac5a15277b826ef"
     }
   ]
 }
