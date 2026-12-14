@@ -1,8 +1,8 @@
 {
-  "version": "1.2.24",
-  "versionCode": 27,
-  "notes": "Alias : « x sur 7 » pour les amis, et « Les autres comptes » pour le propriétaire.",
-  "size": 3923395,
-  "sha256": "18c39bb81789361630c5f5cdff5f7dfbe251531aeb64907ea7b2fb58be50ab69",
-  "path": "android/v1.2.24/Mon-Navigateur.apk"
+  "version": "1.2.25",
+  "versionCode": 28,
+  "notes": "Date de fin des forfaits d’alias dans « Les autres comptes ».",
+  "size": 3923939,
+  "sha256": "9eb937fce21eba7d9c3c9b8615125de7a367940da2c132cc0a97bafc5db97ae1",
+  "path": "android/v1.2.25/Mon-Navigateur.apk"
 }
