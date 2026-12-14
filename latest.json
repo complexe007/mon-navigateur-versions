@@ -1,17 +1,17 @@
 {
-  "version": "3.15.17",
-  "notes": "Suppression des alias e-mail en .com réparée.",
-  "sha256": "4dd42bd7bd0b1267229abc26e34cb2dfef48154f143e8443f9da8ea63416697a",
+  "version": "3.15.18",
+  "notes": "Alias : « Les autres comptes » pour le propriétaire, et « x sur 7 » pour les amis.",
+  "sha256": "ad7fa3a2f73db7d491ffb75677456b88b92b73ace17ebca5f542c68228bc5c72",
   "parts": [
     {
-      "path": "v3.15.17/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.18/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "f6b5ef505b32401e25b2485915204529260168dccc5bb9bf374e3febc0e26bd8"
+      "sha256": "304b7062a2c8c3a16ff4526e600909fea01165fe12052113c6db26b538c1c8a6"
     },
     {
-      "path": "v3.15.17/Mon-Navigateur-Windows.zip.002",
-      "size": 40629413,
-      "sha256": "7f551038c93c22406c6a24aed7ef733bd3fbbe003e8364f80199cb6fa3106a6b"
+      "path": "v3.15.18/Mon-Navigateur-Windows.zip.002",
+      "size": 40631384,
+      "sha256": "cb578b8898d8baf4ccbd81c0698a7c87f74b12e4c8cf53ddf0ff09b328ad4b1b"
     }
   ]
 }

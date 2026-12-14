@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.17",
+      "date": "2026-12-14",
+      "commit": "112d238d9d84a4f276b136f196373ab2175ce957",
+      "notes": "Suppression des alias e-mail en .com réparée.",
+      "sha256": "4dd42bd7bd0b1267229abc26e34cb2dfef48154f143e8443f9da8ea63416697a",
+      "parts": [
+        {
+          "path": "v3.15.17/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "f6b5ef505b32401e25b2485915204529260168dccc5bb9bf374e3febc0e26bd8"
+        },
+        {
+          "path": "v3.15.17/Mon-Navigateur-Windows.zip.002",
+          "size": 40629413,
+          "sha256": "7f551038c93c22406c6a24aed7ef733bd3fbbe003e8364f80199cb6fa3106a6b"
+        }
+      ]
+    },
+    {
       "version": "3.15.16",
       "date": "2026-12-13",
       "commit": "61e873c416eb1bdd721b22dfe93978d4b97e196e",
@@ -92,25 +111,6 @@
           "path": "v3.15.12/Mon-Navigateur-Windows.zip.002",
           "size": 40668387,
           "sha256": "b3f08abee905970f8e376480acbe5d7252c7fe3eef851fa00d5fa5cdc848a8a9"
-        }
-      ]
-    },
-    {
-      "version": "3.15.11",
-      "date": "2026-12-11",
-      "commit": "76cd89a314bb00fbf74f311c75962f3f41220ae4",
-      "notes": "Poubelle sur chaque mot de passe, synchro toutes les 30 secondes.",
-      "sha256": "4243748de92fb11f09d8b339804f22b2ebfd90ad2f5b130199cc316f6559bfa0",
-      "parts": [
-        {
-          "path": "v3.15.11/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "c34b931857ab54a9163c5b58fee4d511a9cdea92b6c6a246abb24522b36c6a1b"
-        },
-        {
-          "path": "v3.15.11/Mon-Navigateur-Windows.zip.002",
-          "size": 40625621,
-          "sha256": "32caba0d0e24028768a0c6c8a5d4acfdc67935df7c00161c389eb6ab9016f7fe"
         }
       ]
     }
