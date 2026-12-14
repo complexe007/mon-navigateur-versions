@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.18",
+      "date": "2026-12-14",
+      "commit": "163e26453521d71f8ad339d323664215129addbc",
+      "notes": "Alias : « Les autres comptes » pour le propriétaire, et « x sur 7 » pour les amis.",
+      "sha256": "ad7fa3a2f73db7d491ffb75677456b88b92b73ace17ebca5f542c68228bc5c72",
+      "parts": [
+        {
+          "path": "v3.15.18/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "304b7062a2c8c3a16ff4526e600909fea01165fe12052113c6db26b538c1c8a6"
+        },
+        {
+          "path": "v3.15.18/Mon-Navigateur-Windows.zip.002",
+          "size": 40631384,
+          "sha256": "cb578b8898d8baf4ccbd81c0698a7c87f74b12e4c8cf53ddf0ff09b328ad4b1b"
+        }
+      ]
+    },
+    {
       "version": "3.15.17",
       "date": "2026-12-14",
       "commit": "112d238d9d84a4f276b136f196373ab2175ce957",
@@ -92,25 +111,6 @@
           "path": "v3.15.13/Mon-Navigateur-Windows.zip.002",
           "size": 40628587,
           "sha256": "57643e14d6cd1d91baa521088f596e1b14eb84ab49fff4fafcc571d6c345629f"
-        }
-      ]
-    },
-    {
-      "version": "3.15.12",
-      "date": "2026-12-13",
-      "commit": "b0098300c158bc2c029839f36da29141f681dc1f",
-      "notes": "Alias e-mail : bouton @ dans la barre, pour créer une adresse par site qui arrive dans ton Gmail.",
-      "sha256": "e013ccf02ba8ca8f5c1ff0fd821f4e8c66fd1f921b48f0d2e1b6fa292f6f2099",
-      "parts": [
-        {
-          "path": "v3.15.12/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "37c25b21ce604fa8a5730da9ac44545cd4eafb6fa9fd81bb4879e730a3ac86e4"
-        },
-        {
-          "path": "v3.15.12/Mon-Navigateur-Windows.zip.002",
-          "size": 40668387,
-          "sha256": "b3f08abee905970f8e376480acbe5d7252c7fe3eef851fa00d5fa5cdc848a8a9"
         }
       ]
     }
