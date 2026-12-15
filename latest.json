@@ -1,17 +1,17 @@
 {
-  "version": "3.15.20",
-  "notes": "L'onglet ouvert a maintenant un cadre bleu, même dans un groupe et même quand les onglets sont tout petits.",
-  "sha256": "2a6af9f207db452ea9baee821382886d098ee0d24c5d0e11be1fced62aec871f",
+  "version": "3.15.21",
+  "notes": "Mon Navigateur s'ouvre maintenant en plein écran. Le bouton du milieu, en haut à droite, le remet en petit.",
+  "sha256": "5e17101470f94f50457a43f99ad67dc21682886f79cf183f6eee1e07dff825bd",
   "parts": [
     {
-      "path": "v3.15.20/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.21/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "f61321c2bee2e56d33d0320503489e5f3dcab3b0e653aafdccdfac1909123351"
+      "sha256": "940fec167cc50e23fb4b4230111712fc5fc56898a03cd7ce86a3d2e1b31c3cbf"
     },
     {
-      "path": "v3.15.20/Mon-Navigateur-Windows.zip.002",
-      "size": 41143408,
-      "sha256": "3db81c402e6907282a9c4f92c0480cc6190f512a54c2ff636ac5a15277b826ef"
+      "path": "v3.15.21/Mon-Navigateur-Windows.zip.002",
+      "size": 41143460,
+      "sha256": "9d3a4fcc7fc57a442b35932920310edf16ce09075e55e647e11174f08ca210cc"
     }
   ]
 }

@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.20",
+      "date": "2026-12-14",
+      "commit": "08ee5beddaaccef6f9f4aca9b9000ff6f4d9e9c5",
+      "notes": "L'onglet ouvert a maintenant un cadre bleu, même dans un groupe et même quand les onglets sont tout petits.",
+      "sha256": "2a6af9f207db452ea9baee821382886d098ee0d24c5d0e11be1fced62aec871f",
+      "parts": [
+        {
+          "path": "v3.15.20/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "f61321c2bee2e56d33d0320503489e5f3dcab3b0e653aafdccdfac1909123351"
+        },
+        {
+          "path": "v3.15.20/Mon-Navigateur-Windows.zip.002",
+          "size": 41143408,
+          "sha256": "3db81c402e6907282a9c4f92c0480cc6190f512a54c2ff636ac5a15277b826ef"
+        }
+      ]
+    },
+    {
       "version": "3.15.19",
       "date": "2026-12-14",
       "commit": "9234b569f9d5ad847cb9b64b67a7ff9dcb89d930",
@@ -92,25 +111,6 @@
           "path": "v3.15.15/Mon-Navigateur-Windows.zip.002",
           "size": 40628971,
           "sha256": "d2ec35221b107cc2c47eeb1928dfea002d11c7d6d5483a008b28969b5f463a19"
-        }
-      ]
-    },
-    {
-      "version": "3.15.14",
-      "date": "2026-12-13",
-      "commit": "432b39ec61fa2237e87a2b15e75f5105c2f49825",
-      "notes": "Alias e-mail : « Cliquer ici pour mettre votre mail » pour les autres comptes.",
-      "sha256": "53c9d4a0105814708f924eaf3c293634f0ed894e9df78127cd5c35589d6e2b59",
-      "parts": [
-        {
-          "path": "v3.15.14/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "c34b931857ab54a9163c5b58fee4d511a9cdea92b6c6a246abb24522b36c6a1b"
-        },
-        {
-          "path": "v3.15.14/Mon-Navigateur-Windows.zip.002",
-          "size": 40628617,
-          "sha256": "1e6123bac15aba5a31b8a287da154e6a39ad6c0d22160f85640aaaadc3fc2a38"
         }
       ]
     }
