@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.21",
+      "date": "2026-12-15",
+      "commit": "309bbb3d13bfa5a1c26ff0f539c541122935c2ea",
+      "notes": "Mon Navigateur s'ouvre maintenant en plein écran. Le bouton du milieu, en haut à droite, le remet en petit.",
+      "sha256": "5e17101470f94f50457a43f99ad67dc21682886f79cf183f6eee1e07dff825bd",
+      "parts": [
+        {
+          "path": "v3.15.21/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "940fec167cc50e23fb4b4230111712fc5fc56898a03cd7ce86a3d2e1b31c3cbf"
+        },
+        {
+          "path": "v3.15.21/Mon-Navigateur-Windows.zip.002",
+          "size": 41143460,
+          "sha256": "9d3a4fcc7fc57a442b35932920310edf16ce09075e55e647e11174f08ca210cc"
+        }
+      ]
+    },
+    {
       "version": "3.15.20",
       "date": "2026-12-14",
       "commit": "08ee5beddaaccef6f9f4aca9b9000ff6f4d9e9c5",
@@ -92,25 +111,6 @@
           "path": "v3.15.16/Mon-Navigateur-Windows.zip.002",
           "size": 40629372,
           "sha256": "482226d401ef3ceca5bb84d8400cd6b52c60372d3251abee722ff253e5d222d2"
-        }
-      ]
-    },
-    {
-      "version": "3.15.15",
-      "date": "2026-12-13",
-      "commit": "ab2a2857b02ca135ceb32f7492ebc7f2afe6f8cb",
-      "notes": "Liste des alias e-mail plus jolie : site en petit, alias en gras, bouton copier rond.",
-      "sha256": "9315a244f0e6ce2e06dc0809a4a9095324d3e4faa3928a2e9fd0f0f4272e6c88",
-      "parts": [
-        {
-          "path": "v3.15.15/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "c34b931857ab54a9163c5b58fee4d511a9cdea92b6c6a246abb24522b36c6a1b"
-        },
-        {
-          "path": "v3.15.15/Mon-Navigateur-Windows.zip.002",
-          "size": 40628971,
-          "sha256": "d2ec35221b107cc2c47eeb1928dfea002d11c7d6d5483a008b28969b5f463a19"
         }
       ]
     }
