@@ -1,8 +1,8 @@
 {
-  "version": "1.2.25",
-  "versionCode": 28,
-  "notes": "Date de fin des forfaits d’alias dans « Les autres comptes ».",
+  "version": "1.2.26",
+  "versionCode": 29,
+  "notes": "Les nouvelles versions sont cherchées toutes les 30 minutes (avant : toutes les 3 heures).",
   "size": 3923939,
-  "sha256": "9eb937fce21eba7d9c3c9b8615125de7a367940da2c132cc0a97bafc5db97ae1",
-  "path": "android/v1.2.25/Mon-Navigateur.apk"
+  "sha256": "cfc50c2bd43f5d8eaecff33c36860dd83d36a639c30dd9d224690b8bd89d4c22",
+  "path": "android/v1.2.26/Mon-Navigateur.apk"
 }
