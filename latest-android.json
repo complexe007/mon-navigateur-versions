@@ -1,8 +1,8 @@
 {
-  "version": "1.2.27",
-  "versionCode": 30,
-  "notes": "Le bouton Accueil garde ta page ouverte : l’accueil s’ouvre dans un autre onglet, et un lien choisi là ne remplace plus ta page.",
-  "size": 3924027,
-  "sha256": "de98b08955373a285e8a2bb11a4b5900f26815a504b43808f2f46fa0b42000bd",
-  "path": "android/v1.2.27/Mon-Navigateur.apk"
+  "version": "1.2.28",
+  "versionCode": 31,
+  "notes": "Comme sur le PC : un lien de l’accueil demande « Continuer dans la même page ? » (Oui / Non, nouvel onglet). Un lien déjà ouvert affiche simplement son onglet.",
+  "size": 3924943,
+  "sha256": "5c2f6c5f424502b70e7bc802f213b020fdfa46e099fdf0d528ea37df857edc16",
+  "path": "android/v1.2.28/Mon-Navigateur.apk"
 }
