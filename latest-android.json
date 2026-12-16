@@ -1,8 +1,8 @@
 {
-  "version": "1.2.26",
-  "versionCode": 29,
-  "notes": "Les nouvelles versions sont cherchées toutes les 30 minutes (avant : toutes les 3 heures).",
-  "size": 3923939,
-  "sha256": "cfc50c2bd43f5d8eaecff33c36860dd83d36a639c30dd9d224690b8bd89d4c22",
-  "path": "android/v1.2.26/Mon-Navigateur.apk"
+  "version": "1.2.27",
+  "versionCode": 30,
+  "notes": "Le bouton Accueil garde ta page ouverte : l’accueil s’ouvre dans un autre onglet, et un lien choisi là ne remplace plus ta page.",
+  "size": 3924027,
+  "sha256": "de98b08955373a285e8a2bb11a4b5900f26815a504b43808f2f46fa0b42000bd",
+  "path": "android/v1.2.27/Mon-Navigateur.apk"
 }
