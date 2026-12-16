@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.22",
+      "date": "2026-12-15",
+      "commit": "2dca06301ce996b6b7674c58424f5c8bf0d342c1",
+      "notes": "Les nouvelles versions sont cherchées toutes les 30 minutes (avant : toutes les 6 heures), pour un PC qui reste toujours ouvert.",
+      "sha256": "e28692ea47489b81ebb513fb3642f4dc02a65b023f334074a7ca92231c742d3d",
+      "parts": [
+        {
+          "path": "v3.15.22/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "3594e5a5af8d37da9ee99f52df2306bc78a56566f98ecce39665afb468c76038"
+        },
+        {
+          "path": "v3.15.22/Mon-Navigateur-Windows.zip.002",
+          "size": 41143548,
+          "sha256": "98c02e89e972032849ece352c2943226487132b40aeed925f7265973c69f9942"
+        }
+      ]
+    },
+    {
       "version": "3.15.21",
       "date": "2026-12-15",
       "commit": "309bbb3d13bfa5a1c26ff0f539c541122935c2ea",
@@ -92,25 +111,6 @@
           "path": "v3.15.17/Mon-Navigateur-Windows.zip.002",
           "size": 40629413,
           "sha256": "7f551038c93c22406c6a24aed7ef733bd3fbbe003e8364f80199cb6fa3106a6b"
-        }
-      ]
-    },
-    {
-      "version": "3.15.16",
-      "date": "2026-12-13",
-      "commit": "61e873c416eb1bdd721b22dfe93978d4b97e196e",
-      "notes": "Choix du domaine pour les nouveaux alias e-mail.",
-      "sha256": "494397bc21f051c359088c869a4a9f5ef7439f2b5cdb12684f0070ebfad824f5",
-      "parts": [
-        {
-          "path": "v3.15.16/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "17abe3e03ecee50bb6407279565bf2cf7d76a7bd3f6bdbc7c4a832acf28baa0f"
-        },
-        {
-          "path": "v3.15.16/Mon-Navigateur-Windows.zip.002",
-          "size": 40629372,
-          "sha256": "482226d401ef3ceca5bb84d8400cd6b52c60372d3251abee722ff253e5d222d2"
         }
       ]
     }

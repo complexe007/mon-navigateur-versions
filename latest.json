@@ -1,17 +1,17 @@
 {
-  "version": "3.15.22",
-  "notes": "Les nouvelles versions sont cherchées toutes les 30 minutes (avant : toutes les 6 heures), pour un PC qui reste toujours ouvert.",
-  "sha256": "e28692ea47489b81ebb513fb3642f4dc02a65b023f334074a7ca92231c742d3d",
+  "version": "3.15.23",
+  "notes": "Un lien ouvert avec le clic droit (« Ouvrir le lien dans un nouvel onglet ») s'ouvre juste à côté de ta page, comme dans Chrome, et non plus au bout de la barre.",
+  "sha256": "3ee6ea4d03321707d93cdfbbcbcc05227ff8284ac742165bde6dd60277a5fa0d",
   "parts": [
     {
-      "path": "v3.15.22/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.23/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "3594e5a5af8d37da9ee99f52df2306bc78a56566f98ecce39665afb468c76038"
+      "sha256": "aab08601daa7f536678cdbfe6cfdf238802b0b52251ac69d556328bcdf271ba8"
     },
     {
-      "path": "v3.15.22/Mon-Navigateur-Windows.zip.002",
-      "size": 41143548,
-      "sha256": "98c02e89e972032849ece352c2943226487132b40aeed925f7265973c69f9942"
+      "path": "v3.15.23/Mon-Navigateur-Windows.zip.002",
+      "size": 41143776,
+      "sha256": "59b62d3d7b26a9477ac3dae60304031a6011a528b1a535729a0ac07828f611f7"
     }
   ]
 }
