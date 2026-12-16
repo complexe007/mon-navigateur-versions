@@ -1,8 +1,8 @@
 {
-  "version": "1.2.28",
-  "versionCode": 31,
-  "notes": "Comme sur le PC : un lien de l’accueil demande « Continuer dans la même page ? » (Oui / Non, nouvel onglet). Un lien déjà ouvert affiche simplement son onglet.",
-  "size": 3924943,
-  "sha256": "5c2f6c5f424502b70e7bc802f213b020fdfa46e099fdf0d528ea37df857edc16",
-  "path": "android/v1.2.28/Mon-Navigateur.apk"
+  "version": "1.2.29",
+  "versionCode": 32,
+  "notes": "Appui long sur un lien : « Ouvrir dans un nouvel onglet » (il s’ouvre juste à côté de ta page, comme sur le PC), « Ouvrir et y aller » ou « Copier l’adresse du lien ».",
+  "size": 3926655,
+  "sha256": "33746c98d0d57e79eb79d6d8760ef1d80914614128a1c1c7becf9e68ccf061a2",
+  "path": "android/v1.2.29/Mon-Navigateur.apk"
 }
