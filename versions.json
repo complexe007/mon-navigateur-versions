@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.23",
+      "date": "2026-12-16",
+      "commit": "e7f28cf574961b088a599dbfc1ba38d9be400db8",
+      "notes": "Un lien ouvert avec le clic droit (« Ouvrir le lien dans un nouvel onglet ») s'ouvre juste à côté de ta page, comme dans Chrome, et non plus au bout de la barre.",
+      "sha256": "3ee6ea4d03321707d93cdfbbcbcc05227ff8284ac742165bde6dd60277a5fa0d",
+      "parts": [
+        {
+          "path": "v3.15.23/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "aab08601daa7f536678cdbfe6cfdf238802b0b52251ac69d556328bcdf271ba8"
+        },
+        {
+          "path": "v3.15.23/Mon-Navigateur-Windows.zip.002",
+          "size": 41143776,
+          "sha256": "59b62d3d7b26a9477ac3dae60304031a6011a528b1a535729a0ac07828f611f7"
+        }
+      ]
+    },
+    {
       "version": "3.15.22",
       "date": "2026-12-15",
       "commit": "2dca06301ce996b6b7674c58424f5c8bf0d342c1",
@@ -92,25 +111,6 @@
           "path": "v3.15.18/Mon-Navigateur-Windows.zip.002",
           "size": 40631384,
           "sha256": "cb578b8898d8baf4ccbd81c0698a7c87f74b12e4c8cf53ddf0ff09b328ad4b1b"
-        }
-      ]
-    },
-    {
-      "version": "3.15.17",
-      "date": "2026-12-14",
-      "commit": "112d238d9d84a4f276b136f196373ab2175ce957",
-      "notes": "Suppression des alias e-mail en .com réparée.",
-      "sha256": "4dd42bd7bd0b1267229abc26e34cb2dfef48154f143e8443f9da8ea63416697a",
-      "parts": [
-        {
-          "path": "v3.15.17/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "f6b5ef505b32401e25b2485915204529260168dccc5bb9bf374e3febc0e26bd8"
-        },
-        {
-          "path": "v3.15.17/Mon-Navigateur-Windows.zip.002",
-          "size": 40629413,
-          "sha256": "7f551038c93c22406c6a24aed7ef733bd3fbbe003e8364f80199cb6fa3106a6b"
         }
       ]
     }

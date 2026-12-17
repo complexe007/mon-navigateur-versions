@@ -1,17 +1,17 @@
 {
-  "version": "3.15.23",
-  "notes": "Un lien ouvert avec le clic droit (« Ouvrir le lien dans un nouvel onglet ») s'ouvre juste à côté de ta page, comme dans Chrome, et non plus au bout de la barre.",
-  "sha256": "3ee6ea4d03321707d93cdfbbcbcc05227ff8284ac742165bde6dd60277a5fa0d",
+  "version": "3.15.24",
+  "notes": "Alias e-mail (propriétaire) : tu peux choisir le nom de l’alias, par exemple admin@monts-taxi.com, au lieu d’un nom au hasard.",
+  "sha256": "01ecaec37b5481fc7430546a67e8ae112e68f2df2f014c60991970d84677ccbc",
   "parts": [
     {
-      "path": "v3.15.23/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.24/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "aab08601daa7f536678cdbfe6cfdf238802b0b52251ac69d556328bcdf271ba8"
+      "sha256": "7aa38078a5a652c737a6bf8287adea261a7bc6c8dd95e47b7f57b4bf8a30e660"
     },
     {
-      "path": "v3.15.23/Mon-Navigateur-Windows.zip.002",
-      "size": 41143776,
-      "sha256": "59b62d3d7b26a9477ac3dae60304031a6011a528b1a535729a0ac07828f611f7"
+      "path": "v3.15.24/Mon-Navigateur-Windows.zip.002",
+      "size": 41143985,
+      "sha256": "972cfb8f07986e09705ead943b9b728044e42b6cbaf61a8ea978a832769485ee"
     }
   ]
 }

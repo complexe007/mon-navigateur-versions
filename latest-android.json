@@ -1,8 +1,8 @@
 {
-  "version": "1.2.29",
-  "versionCode": 32,
-  "notes": "Appui long sur un lien : « Ouvrir dans un nouvel onglet » (il s’ouvre juste à côté de ta page, comme sur le PC), « Ouvrir et y aller » ou « Copier l’adresse du lien ».",
-  "size": 3926655,
-  "sha256": "33746c98d0d57e79eb79d6d8760ef1d80914614128a1c1c7becf9e68ccf061a2",
-  "path": "android/v1.2.29/Mon-Navigateur.apk"
+  "version": "1.2.30",
+  "versionCode": 33,
+  "notes": "Alias e-mail (propriétaire) : tu peux choisir le nom de l’alias, par exemple admin@monts-taxi.com, au lieu d’un nom au hasard.",
+  "size": 3928411,
+  "sha256": "d017a84b50a916078e0ae794cc80290302e24a0f0bd64308ab99c3292c392feb",
+  "path": "android/v1.2.30/Mon-Navigateur.apk"
 }
