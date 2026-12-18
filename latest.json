@@ -1,17 +1,17 @@
 {
-  "version": "3.15.24",
-  "notes": "Alias e-mail (propriétaire) : tu peux choisir le nom de l’alias, par exemple admin@monts-taxi.com, au lieu d’un nom au hasard.",
-  "sha256": "01ecaec37b5481fc7430546a67e8ae112e68f2df2f014c60991970d84677ccbc",
+  "version": "3.15.25",
+  "notes": "Synchronisation : lien « Mot de passe perdu ? » dans la fenêtre de connexion. Il ouvre une page qui t’envoie un e-mail pour choisir un nouveau mot de passe.",
+  "sha256": "f872c96b4e5e265efe39482b780e5093b522f248a50fd2d6a63d24c5cdc5383c",
   "parts": [
     {
-      "path": "v3.15.24/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.25/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "7aa38078a5a652c737a6bf8287adea261a7bc6c8dd95e47b7f57b4bf8a30e660"
+      "sha256": "a508521dca945c794e01a11dc7c761d01a9f36075dc7ebcbf2cf8ebb87f07656"
     },
     {
-      "path": "v3.15.24/Mon-Navigateur-Windows.zip.002",
-      "size": 41143985,
-      "sha256": "972cfb8f07986e09705ead943b9b728044e42b6cbaf61a8ea978a832769485ee"
+      "path": "v3.15.25/Mon-Navigateur-Windows.zip.002",
+      "size": 41144136,
+      "sha256": "92c350b729a9d40a968958252b323cacb05538fd3582dc9d1d030c94a48697b4"
     }
   ]
 }

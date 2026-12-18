@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.24",
+      "date": "2026-12-17",
+      "commit": "1c331dc7481e4b403e138ccff6b99344d7eb3a06",
+      "notes": "Alias e-mail (propriétaire) : tu peux choisir le nom de l’alias, par exemple admin@monts-taxi.com, au lieu d’un nom au hasard.",
+      "sha256": "01ecaec37b5481fc7430546a67e8ae112e68f2df2f014c60991970d84677ccbc",
+      "parts": [
+        {
+          "path": "v3.15.24/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "7aa38078a5a652c737a6bf8287adea261a7bc6c8dd95e47b7f57b4bf8a30e660"
+        },
+        {
+          "path": "v3.15.24/Mon-Navigateur-Windows.zip.002",
+          "size": 41143985,
+          "sha256": "972cfb8f07986e09705ead943b9b728044e42b6cbaf61a8ea978a832769485ee"
+        }
+      ]
+    },
+    {
       "version": "3.15.23",
       "date": "2026-12-16",
       "commit": "e7f28cf574961b088a599dbfc1ba38d9be400db8",
@@ -92,25 +111,6 @@
           "path": "v3.15.19/Mon-Navigateur-Windows.zip.002",
           "size": 41143372,
           "sha256": "08b5c7311daf9e33a3e615ee3e07aee14a55f573ad13e319cbb2e0a2b1a610b8"
-        }
-      ]
-    },
-    {
-      "version": "3.15.18",
-      "date": "2026-12-14",
-      "commit": "163e26453521d71f8ad339d323664215129addbc",
-      "notes": "Alias : « Les autres comptes » pour le propriétaire, et « x sur 7 » pour les amis.",
-      "sha256": "ad7fa3a2f73db7d491ffb75677456b88b92b73ace17ebca5f542c68228bc5c72",
-      "parts": [
-        {
-          "path": "v3.15.18/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "304b7062a2c8c3a16ff4526e600909fea01165fe12052113c6db26b538c1c8a6"
-        },
-        {
-          "path": "v3.15.18/Mon-Navigateur-Windows.zip.002",
-          "size": 40631384,
-          "sha256": "cb578b8898d8baf4ccbd81c0698a7c87f74b12e4c8cf53ddf0ff09b328ad4b1b"
         }
       ]
     }

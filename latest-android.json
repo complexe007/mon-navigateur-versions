@@ -1,8 +1,8 @@
 {
-  "version": "1.2.30",
-  "versionCode": 33,
-  "notes": "Alias e-mail (propriétaire) : tu peux choisir le nom de l’alias, par exemple admin@monts-taxi.com, au lieu d’un nom au hasard.",
-  "size": 3928411,
-  "sha256": "d017a84b50a916078e0ae794cc80290302e24a0f0bd64308ab99c3292c392feb",
-  "path": "android/v1.2.30/Mon-Navigateur.apk"
+  "version": "1.2.31",
+  "versionCode": 34,
+  "notes": "Synchronisation : lien « Mot de passe perdu ? » dans la fenêtre « Se connecter ». Il ouvre une page qui t’envoie un e-mail pour choisir un nouveau mot de passe.",
+  "size": 3928919,
+  "sha256": "a4b6e8e02d05a0cf86a977212acdaecfcb6cfd7fd781f2a8a58147d3870a5dbf",
+  "path": "android/v1.2.31/Mon-Navigateur.apk"
 }

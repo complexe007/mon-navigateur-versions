@@ -1,8 +1,8 @@
 {
-  "version": "1.0.1",
-  "versionCode": 2,
-  "notes": "Propriétaire : tu peux choisir le nom de l’alias (ex. admin@monts-taxi.com) au lieu d’un nom au hasard.",
-  "size": 2306877,
-  "sha256": "6f961d6155c182e913dfe3ad2318a4db4d69e738d209b46bf6421da0b06d122d",
-  "path": "alias/v1.0.1/Mes-Alias.apk"
+  "version": "1.0.2",
+  "versionCode": 3,
+  "notes": "Lien « Mot de passe perdu ? » sur l’écran de connexion : une page t’envoie un e-mail pour choisir un nouveau mot de passe.",
+  "size": 2307501,
+  "sha256": "36035f9038dee71792786b3f6e78a7a6af507c050db9fecb6485d0b3e12f7eb8",
+  "path": "alias/v1.0.2/Mes-Alias.apk"
 }
