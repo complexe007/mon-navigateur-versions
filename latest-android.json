@@ -1,8 +1,8 @@
 {
-  "version": "1.2.31",
-  "versionCode": 34,
-  "notes": "Synchronisation : lien « Mot de passe perdu ? » dans la fenêtre « Se connecter ». Il ouvre une page qui t’envoie un e-mail pour choisir un nouveau mot de passe.",
-  "size": 3928919,
-  "sha256": "a4b6e8e02d05a0cf86a977212acdaecfcb6cfd7fd781f2a8a58147d3870a5dbf",
-  "path": "android/v1.2.31/Mon-Navigateur.apk"
+  "version": "1.2.32",
+  "versionCode": 35,
+  "notes": "Nouveau : « Supprimer mon compte » dans Réglages > Synchronisation. Ce qui est sur le téléphone reste ici.",
+  "size": 3931903,
+  "sha256": "8a64d06fbba54de1a9f7b092f1bcd2adcf6d248cfcad1f13de0dbdf77cd195a9",
+  "path": "android/v1.2.32/Mon-Navigateur.apk"
 }

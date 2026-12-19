@@ -1,8 +1,8 @@
 {
-  "version": "1.0.7",
-  "versionCode": 8,
-  "notes": "Version de test : la mise à jour fonctionne avec la nouvelle clé.",
-  "size": 2309741,
-  "sha256": "7d42a477a21a87487ebb90608be0bdb97406d7c2a31d54ec0fe7cf11c9bd11c0",
-  "path": "alias/v1.0.7/Mes-Alias.apk"
+  "version": "1.0.8",
+  "versionCode": 9,
+  "notes": "Nouveau : « Supprimer mon compte » dans le menu (les 3 points).",
+  "size": 2311917,
+  "sha256": "8f8e67f7b8068396423ac3c9d0d073e24cca62ecc65693d906eeded3a2f1b616",
+  "path": "alias/v1.0.8/Mes-Alias.apk"
 }
