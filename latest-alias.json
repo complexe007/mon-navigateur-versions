@@ -1,8 +1,8 @@
 {
-  "version": "1.0.5",
-  "versionCode": 6,
-  "notes": "En bas de l’écran : ta version et un bouton « Vérifier les mises à jour ». Mes Alias demande aussi tout de suite l’autorisation d’installer ses mises à jour.",
+  "version": "1.0.6",
+  "versionCode": 7,
+  "notes": "Version de test : si tu vois ce message, la mise à jour marche.",
   "size": 2309741,
-  "sha256": "fd0b9653171d6992bbf2570e48aeb9601e77f8569d35875eebfe840e1d54d73a",
-  "path": "alias/v1.0.5/Mes-Alias.apk"
+  "sha256": "cdf1c8bec00cdfe64c26e2b65336f4ef95e5ddd4b3fd97651f7395ca7ff8f890",
+  "path": "alias/v1.0.6/Mes-Alias.apk"
 }
