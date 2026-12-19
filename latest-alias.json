@@ -1,8 +1,8 @@
 {
-  "version": "1.0.6",
-  "versionCode": 7,
-  "notes": "Version de test : si tu vois ce message, la mise à jour marche.",
+  "version": "1.0.7",
+  "versionCode": 8,
+  "notes": "Version de test : la mise à jour fonctionne avec la nouvelle clé.",
   "size": 2309741,
-  "sha256": "cdf1c8bec00cdfe64c26e2b65336f4ef95e5ddd4b3fd97651f7395ca7ff8f890",
-  "path": "alias/v1.0.6/Mes-Alias.apk"
+  "sha256": "7d42a477a21a87487ebb90608be0bdb97406d7c2a31d54ec0fe7cf11c9bd11c0",
+  "path": "alias/v1.0.7/Mes-Alias.apk"
 }
