@@ -1,8 +1,8 @@
 {
-  "version": "1.0.8",
-  "versionCode": 9,
-  "notes": "Nouveau : « Supprimer mon compte » dans le menu (les 3 points).",
-  "size": 2311917,
-  "sha256": "8f8e67f7b8068396423ac3c9d0d073e24cca62ecc65693d906eeded3a2f1b616",
-  "path": "alias/v1.0.8/Mes-Alias.apk"
+  "version": "1.0.9",
+  "versionCode": 10,
+  "notes": "Nouveau : « Créer un compte » directement dans Mes Alias.",
+  "size": 2314341,
+  "sha256": "1bef5aa1b18f24904a8bbd0af3a9a79e09cfacb532bf24cbe1a7e341d0e1c2bc",
+  "path": "alias/v1.0.9/Mes-Alias.apk"
 }
