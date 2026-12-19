@@ -1,8 +1,8 @@
 {
-  "version": "1.0.2",
-  "versionCode": 3,
-  "notes": "Lien « Mot de passe perdu ? » sur l’écran de connexion : une page t’envoie un e-mail pour choisir un nouveau mot de passe.",
-  "size": 2307501,
-  "sha256": "36035f9038dee71792786b3f6e78a7a6af507c050db9fecb6485d0b3e12f7eb8",
-  "path": "alias/v1.0.2/Mes-Alias.apk"
+  "version": "1.0.4",
+  "versionCode": 5,
+  "notes": "Version de test : la mise à jour se fait maintenant toute seule après l’autorisation.",
+  "size": 2308093,
+  "sha256": "1188120ae224fe9f39abaf3bdb61a47dde880cac9325424d8f3e7dbc774444a3",
+  "path": "alias/v1.0.4/Mes-Alias.apk"
 }
