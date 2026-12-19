@@ -1,8 +1,8 @@
 {
-  "version": "1.0.9",
-  "versionCode": 10,
-  "notes": "Nouveau : « Créer un compte » directement dans Mes Alias.",
-  "size": 2314341,
-  "sha256": "1bef5aa1b18f24904a8bbd0af3a9a79e09cfacb532bf24cbe1a7e341d0e1c2bc",
-  "path": "alias/v1.0.9/Mes-Alias.apk"
+  "version": "1.0.10",
+  "versionCode": 11,
+  "notes": "Mise à niveau pour Android 16 (exigé par le Play Store).",
+  "size": 2311473,
+  "sha256": "26a2bffbfeff29f36f36c3d1a363b98dfcade8a7589e4054fe506b86ff95dc35",
+  "path": "alias/v1.0.10/Mes-Alias.apk"
 }
