@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.25",
+      "date": "2026-12-18",
+      "commit": "2505b98a87b8b79e1c03444d0f75301755f461f0",
+      "notes": "Synchronisation : lien « Mot de passe perdu ? » dans la fenêtre de connexion. Il ouvre une page qui t’envoie un e-mail pour choisir un nouveau mot de passe.",
+      "sha256": "f872c96b4e5e265efe39482b780e5093b522f248a50fd2d6a63d24c5cdc5383c",
+      "parts": [
+        {
+          "path": "v3.15.25/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "a508521dca945c794e01a11dc7c761d01a9f36075dc7ebcbf2cf8ebb87f07656"
+        },
+        {
+          "path": "v3.15.25/Mon-Navigateur-Windows.zip.002",
+          "size": 41144136,
+          "sha256": "92c350b729a9d40a968958252b323cacb05538fd3582dc9d1d030c94a48697b4"
+        }
+      ]
+    },
+    {
       "version": "3.15.24",
       "date": "2026-12-17",
       "commit": "1c331dc7481e4b403e138ccff6b99344d7eb3a06",
@@ -92,25 +111,6 @@
           "path": "v3.15.20/Mon-Navigateur-Windows.zip.002",
           "size": 41143408,
           "sha256": "3db81c402e6907282a9c4f92c0480cc6190f512a54c2ff636ac5a15277b826ef"
-        }
-      ]
-    },
-    {
-      "version": "3.15.19",
-      "date": "2026-12-14",
-      "commit": "9234b569f9d5ad847cb9b64b67a7ff9dcb89d930",
-      "notes": "L'onglet ouvert est maintenant bien visible : barre bleue en haut, fond bleuté et titre en gras.",
-      "sha256": "31047015a2f738aace27b7ba2ba26f473b8db0c639aebc210d79d91e54ba8133",
-      "parts": [
-        {
-          "path": "v3.15.19/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "aa88749a12a7925c46621d7eb0698f41e773d2720fdf2be3d83f413add770af0"
-        },
-        {
-          "path": "v3.15.19/Mon-Navigateur-Windows.zip.002",
-          "size": 41143372,
-          "sha256": "08b5c7311daf9e33a3e615ee3e07aee14a55f573ad13e319cbb2e0a2b1a610b8"
         }
       ]
     }

@@ -1,17 +1,17 @@
 {
-  "version": "3.15.25",
-  "notes": "Synchronisation : lien « Mot de passe perdu ? » dans la fenêtre de connexion. Il ouvre une page qui t’envoie un e-mail pour choisir un nouveau mot de passe.",
-  "sha256": "f872c96b4e5e265efe39482b780e5093b522f248a50fd2d6a63d24c5cdc5383c",
+  "version": "3.15.26",
+  "notes": "La vérification Cloudflare « Je suis humain » passe mieux : le bloqueur de pubs ne touche plus à la vérification, et l'onglet n'est plus mis en pause pendant qu'elle se fait.",
+  "sha256": "3c27649f65b8e4c2d687dd8ee8588355e983ca6186478997045e5be49247a3cf",
   "parts": [
     {
-      "path": "v3.15.25/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.26/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "a508521dca945c794e01a11dc7c761d01a9f36075dc7ebcbf2cf8ebb87f07656"
+      "sha256": "e5e8a1cf6f4a6c3bc5cdd984c0f9277e8b22ffe24c3e5ab2bd4dd8d49b986ce0"
     },
     {
-      "path": "v3.15.25/Mon-Navigateur-Windows.zip.002",
-      "size": 41144136,
-      "sha256": "92c350b729a9d40a968958252b323cacb05538fd3582dc9d1d030c94a48697b4"
+      "path": "v3.15.26/Mon-Navigateur-Windows.zip.002",
+      "size": 41144510,
+      "sha256": "b223780d8849b654e9f719e1635b53fec6d74fbbe33f4caddbfa24b496edad03"
     }
   ]
 }
