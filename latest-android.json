@@ -1,8 +1,8 @@
 {
-  "version": "1.2.33",
-  "versionCode": 36,
-  "notes": "Mise à niveau pour Android 16 (exigé par le Play Store).",
-  "size": 3927387,
-  "sha256": "0f62d785907a8c864bfd92863a28ac8c227f6c65212d5fe0655d3ca358eb3404",
-  "path": "android/v1.2.33/Mon-Navigateur.apk"
+  "version": "1.2.34",
+  "versionCode": 37,
+  "notes": "La vérification Cloudflare « Je suis humain » passe mieux : sur les sites protégés par Cloudflare, plus rien n’est ajouté dans la page.",
+  "size": 3927439,
+  "sha256": "b15630ac3dbbc1c5536ab6190f4006b0145d49208db3cf97ab9a91838bfb402e",
+  "path": "android/v1.2.34/Mon-Navigateur.apk"
 }
