@@ -1,17 +1,17 @@
 {
-  "version": "3.15.27",
-  "notes": "Le bouton « Copier » marche maintenant pour tous les alias e-mail, y compris ceux dont tu as choisi le nom (ex. : admin).",
-  "sha256": "a40e23d16fee96a1be9a634d1377691bce882948c0e2c0a48cc5af611ca95f55",
+  "version": "3.15.28",
+  "notes": "ChatGPT marche de nouveau : le bloqueur de pubs ne touche plus à chatgpt.com (il n'y a pas de pubs là-dessus).",
+  "sha256": "02be54b98ccddf4cbe197116ef4410ce511394f44934d1ac8d45bfc22bef6727",
   "parts": [
     {
-      "path": "v3.15.27/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.28/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "0f7b5c704ccb64104cb8252301cb4492e9fa44e4f4d2d380d646a2eab2b8df82"
+      "sha256": "e025bcb8c21e693c72799f8c861837f06ca7d3bd6e877b97a7788b5ba2d8bbd4"
     },
     {
-      "path": "v3.15.27/Mon-Navigateur-Windows.zip.002",
-      "size": 41144596,
-      "sha256": "bb4fcdfaeb227cfca9502bc664d74edb9cfba1ec3622911be00e458c4383b2cf"
+      "path": "v3.15.28/Mon-Navigateur-Windows.zip.002",
+      "size": 41144693,
+      "sha256": "313407ebe435e6d9ed299a67318632454513e17d2985a9cb6e5aefadb96bc679"
     }
   ]
 }

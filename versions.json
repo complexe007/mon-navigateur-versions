@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.27",
+      "date": "2026-12-21",
+      "commit": "c9ba90b69c2554cd9d8129accd975e924d9d39b4",
+      "notes": "Le bouton « Copier » marche maintenant pour tous les alias e-mail, y compris ceux dont tu as choisi le nom (ex. : admin).",
+      "sha256": "a40e23d16fee96a1be9a634d1377691bce882948c0e2c0a48cc5af611ca95f55",
+      "parts": [
+        {
+          "path": "v3.15.27/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "0f7b5c704ccb64104cb8252301cb4492e9fa44e4f4d2d380d646a2eab2b8df82"
+        },
+        {
+          "path": "v3.15.27/Mon-Navigateur-Windows.zip.002",
+          "size": 41144596,
+          "sha256": "bb4fcdfaeb227cfca9502bc664d74edb9cfba1ec3622911be00e458c4383b2cf"
+        }
+      ]
+    },
+    {
       "version": "3.15.26",
       "date": "2026-12-20",
       "commit": "2f5d483be883ce3387715ac212dc894fcd384938",
@@ -92,25 +111,6 @@
           "path": "v3.15.22/Mon-Navigateur-Windows.zip.002",
           "size": 41143548,
           "sha256": "98c02e89e972032849ece352c2943226487132b40aeed925f7265973c69f9942"
-        }
-      ]
-    },
-    {
-      "version": "3.15.21",
-      "date": "2026-12-15",
-      "commit": "309bbb3d13bfa5a1c26ff0f539c541122935c2ea",
-      "notes": "Mon Navigateur s'ouvre maintenant en plein écran. Le bouton du milieu, en haut à droite, le remet en petit.",
-      "sha256": "5e17101470f94f50457a43f99ad67dc21682886f79cf183f6eee1e07dff825bd",
-      "parts": [
-        {
-          "path": "v3.15.21/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "940fec167cc50e23fb4b4230111712fc5fc56898a03cd7ce86a3d2e1b31c3cbf"
-        },
-        {
-          "path": "v3.15.21/Mon-Navigateur-Windows.zip.002",
-          "size": 41143460,
-          "sha256": "9d3a4fcc7fc57a442b35932920310edf16ce09075e55e647e11174f08ca210cc"
         }
       ]
     }
