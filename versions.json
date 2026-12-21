@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.26",
+      "date": "2026-12-20",
+      "commit": "2f5d483be883ce3387715ac212dc894fcd384938",
+      "notes": "La vérification Cloudflare « Je suis humain » passe mieux : le bloqueur de pubs ne touche plus à la vérification, et l'onglet n'est plus mis en pause pendant qu'elle se fait.",
+      "sha256": "3c27649f65b8e4c2d687dd8ee8588355e983ca6186478997045e5be49247a3cf",
+      "parts": [
+        {
+          "path": "v3.15.26/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "e5e8a1cf6f4a6c3bc5cdd984c0f9277e8b22ffe24c3e5ab2bd4dd8d49b986ce0"
+        },
+        {
+          "path": "v3.15.26/Mon-Navigateur-Windows.zip.002",
+          "size": 41144510,
+          "sha256": "b223780d8849b654e9f719e1635b53fec6d74fbbe33f4caddbfa24b496edad03"
+        }
+      ]
+    },
+    {
       "version": "3.15.25",
       "date": "2026-12-18",
       "commit": "2505b98a87b8b79e1c03444d0f75301755f461f0",
@@ -92,25 +111,6 @@
           "path": "v3.15.21/Mon-Navigateur-Windows.zip.002",
           "size": 41143460,
           "sha256": "9d3a4fcc7fc57a442b35932920310edf16ce09075e55e647e11174f08ca210cc"
-        }
-      ]
-    },
-    {
-      "version": "3.15.20",
-      "date": "2026-12-14",
-      "commit": "08ee5beddaaccef6f9f4aca9b9000ff6f4d9e9c5",
-      "notes": "L'onglet ouvert a maintenant un cadre bleu, même dans un groupe et même quand les onglets sont tout petits.",
-      "sha256": "2a6af9f207db452ea9baee821382886d098ee0d24c5d0e11be1fced62aec871f",
-      "parts": [
-        {
-          "path": "v3.15.20/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "f61321c2bee2e56d33d0320503489e5f3dcab3b0e653aafdccdfac1909123351"
-        },
-        {
-          "path": "v3.15.20/Mon-Navigateur-Windows.zip.002",
-          "size": 41143408,
-          "sha256": "3db81c402e6907282a9c4f92c0480cc6190f512a54c2ff636ac5a15277b826ef"
         }
       ]
     }
