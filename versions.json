@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.29",
+      "date": "2026-12-28",
+      "commit": "8b68565224c9bc6b0f9ef0210c855f99b1ebf172",
+      "notes": "Quand tu fermes un onglet, le navigateur va maintenant au dernier onglet que tu regardais (avant, l'écran restait parfois vide).",
+      "sha256": "d20e300d9e51b5534dc90f910378de3f6938157476a4109ba575e190ba465a38",
+      "parts": [
+        {
+          "path": "v3.15.29/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "75649b28ed2e7d93cc9b50a565fcad9c10aa1d33f05682183a0b85a8f02597f0"
+        },
+        {
+          "path": "v3.15.29/Mon-Navigateur-Windows.zip.002",
+          "size": 41144907,
+          "sha256": "bc991efb88be76f7f8670c0ef41002d33e4f6f179784fd0f5100b91d0b6a1d0d"
+        }
+      ]
+    },
+    {
       "version": "3.15.28",
       "date": "2026-12-21",
       "commit": "56f7718107e98645915a04bd3a94bbb82a982354",
@@ -92,25 +111,6 @@
           "path": "v3.15.24/Mon-Navigateur-Windows.zip.002",
           "size": 41143985,
           "sha256": "972cfb8f07986e09705ead943b9b728044e42b6cbaf61a8ea978a832769485ee"
-        }
-      ]
-    },
-    {
-      "version": "3.15.23",
-      "date": "2026-12-16",
-      "commit": "e7f28cf574961b088a599dbfc1ba38d9be400db8",
-      "notes": "Un lien ouvert avec le clic droit (« Ouvrir le lien dans un nouvel onglet ») s'ouvre juste à côté de ta page, comme dans Chrome, et non plus au bout de la barre.",
-      "sha256": "3ee6ea4d03321707d93cdfbbcbcc05227ff8284ac742165bde6dd60277a5fa0d",
-      "parts": [
-        {
-          "path": "v3.15.23/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "aab08601daa7f536678cdbfe6cfdf238802b0b52251ac69d556328bcdf271ba8"
-        },
-        {
-          "path": "v3.15.23/Mon-Navigateur-Windows.zip.002",
-          "size": 41143776,
-          "sha256": "59b62d3d7b26a9477ac3dae60304031a6011a528b1a535729a0ac07828f611f7"
         }
       ]
     }

@@ -1,17 +1,17 @@
 {
-  "version": "3.15.29",
-  "notes": "Quand tu fermes un onglet, le navigateur va maintenant au dernier onglet que tu regardais (avant, l'écran restait parfois vide).",
-  "sha256": "d20e300d9e51b5534dc90f910378de3f6938157476a4109ba575e190ba465a38",
+  "version": "3.15.30",
+  "notes": "Zoom comme dans Chrome : Ctrl + molette, Ctrl+plus, Ctrl+moins, Ctrl+0. Le zoom est retenu pour chaque site, et un petit bouton (ex. : 80 %) dans la barre d'adresse remet à 100 %.",
+  "sha256": "39f4e570af4a19cf105b5027238a2b5608938d1da065f075a9f17f5a2d420f2d",
   "parts": [
     {
-      "path": "v3.15.29/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.30/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "75649b28ed2e7d93cc9b50a565fcad9c10aa1d33f05682183a0b85a8f02597f0"
+      "sha256": "fbc929f50aa5804e2a89b71dc80115c4214e4a4db2139f8a5833b52610c1fd35"
     },
     {
-      "path": "v3.15.29/Mon-Navigateur-Windows.zip.002",
-      "size": 41144907,
-      "sha256": "bc991efb88be76f7f8670c0ef41002d33e4f6f179784fd0f5100b91d0b6a1d0d"
+      "path": "v3.15.30/Mon-Navigateur-Windows.zip.002",
+      "size": 41146328,
+      "sha256": "22fe4a1ea77f088a8a6f7c188c4b85da141721e1a693924ae60d2c65a71af60e"
     }
   ]
 }
