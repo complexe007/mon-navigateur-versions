@@ -1,17 +1,17 @@
 {
-  "version": "3.15.28",
-  "notes": "ChatGPT marche de nouveau : le bloqueur de pubs ne touche plus à chatgpt.com (il n'y a pas de pubs là-dessus).",
-  "sha256": "02be54b98ccddf4cbe197116ef4410ce511394f44934d1ac8d45bfc22bef6727",
+  "version": "3.15.29",
+  "notes": "Quand tu fermes un onglet, le navigateur va maintenant au dernier onglet que tu regardais (avant, l'écran restait parfois vide).",
+  "sha256": "d20e300d9e51b5534dc90f910378de3f6938157476a4109ba575e190ba465a38",
   "parts": [
     {
-      "path": "v3.15.28/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.29/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "e025bcb8c21e693c72799f8c861837f06ca7d3bd6e877b97a7788b5ba2d8bbd4"
+      "sha256": "75649b28ed2e7d93cc9b50a565fcad9c10aa1d33f05682183a0b85a8f02597f0"
     },
     {
-      "path": "v3.15.28/Mon-Navigateur-Windows.zip.002",
-      "size": 41144693,
-      "sha256": "313407ebe435e6d9ed299a67318632454513e17d2985a9cb6e5aefadb96bc679"
+      "path": "v3.15.29/Mon-Navigateur-Windows.zip.002",
+      "size": 41144907,
+      "sha256": "bc991efb88be76f7f8670c0ef41002d33e4f6f179784fd0f5100b91d0b6a1d0d"
     }
   ]
 }

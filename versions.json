@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.28",
+      "date": "2026-12-21",
+      "commit": "56f7718107e98645915a04bd3a94bbb82a982354",
+      "notes": "ChatGPT marche de nouveau : le bloqueur de pubs ne touche plus à chatgpt.com (il n'y a pas de pubs là-dessus).",
+      "sha256": "02be54b98ccddf4cbe197116ef4410ce511394f44934d1ac8d45bfc22bef6727",
+      "parts": [
+        {
+          "path": "v3.15.28/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "e025bcb8c21e693c72799f8c861837f06ca7d3bd6e877b97a7788b5ba2d8bbd4"
+        },
+        {
+          "path": "v3.15.28/Mon-Navigateur-Windows.zip.002",
+          "size": 41144693,
+          "sha256": "313407ebe435e6d9ed299a67318632454513e17d2985a9cb6e5aefadb96bc679"
+        }
+      ]
+    },
+    {
       "version": "3.15.27",
       "date": "2026-12-21",
       "commit": "c9ba90b69c2554cd9d8129accd975e924d9d39b4",
@@ -92,25 +111,6 @@
           "path": "v3.15.23/Mon-Navigateur-Windows.zip.002",
           "size": 41143776,
           "sha256": "59b62d3d7b26a9477ac3dae60304031a6011a528b1a535729a0ac07828f611f7"
-        }
-      ]
-    },
-    {
-      "version": "3.15.22",
-      "date": "2026-12-15",
-      "commit": "2dca06301ce996b6b7674c58424f5c8bf0d342c1",
-      "notes": "Les nouvelles versions sont cherchées toutes les 30 minutes (avant : toutes les 6 heures), pour un PC qui reste toujours ouvert.",
-      "sha256": "e28692ea47489b81ebb513fb3642f4dc02a65b023f334074a7ca92231c742d3d",
-      "parts": [
-        {
-          "path": "v3.15.22/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "3594e5a5af8d37da9ee99f52df2306bc78a56566f98ecce39665afb468c76038"
-        },
-        {
-          "path": "v3.15.22/Mon-Navigateur-Windows.zip.002",
-          "size": 41143548,
-          "sha256": "98c02e89e972032849ece352c2943226487132b40aeed925f7265973c69f9942"
         }
       ]
     }
