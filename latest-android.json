@@ -1,8 +1,8 @@
 {
-  "version": "1.2.34",
-  "versionCode": 37,
-  "notes": "La vérification Cloudflare « Je suis humain » passe mieux : sur les sites protégés par Cloudflare, plus rien n’est ajouté dans la page.",
-  "size": 3927439,
-  "sha256": "b15630ac3dbbc1c5536ab6190f4006b0145d49208db3cf97ab9a91838bfb402e",
-  "path": "android/v1.2.34/Mon-Navigateur.apk"
+  "version": "1.2.35",
+  "versionCode": 38,
+  "notes": "Les fichiers .torrent se téléchargent de nouveau sur les sites protégés par Cloudflare (c411, etc.).",
+  "size": 3928515,
+  "sha256": "816c95d802e72773f189f01c26fc1886a91499ba770cfa7280468c92cf51a0b1",
+  "path": "android/v1.2.35/Mon-Navigateur.apk"
 }
