@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.30",
+      "date": "2026-12-28",
+      "commit": "58342475a9aa47870498d40c75b284ffc1fe85b3",
+      "notes": "Zoom comme dans Chrome : Ctrl + molette, Ctrl+plus, Ctrl+moins, Ctrl+0. Le zoom est retenu pour chaque site, et un petit bouton (ex. : 80 %) dans la barre d'adresse remet à 100 %.",
+      "sha256": "39f4e570af4a19cf105b5027238a2b5608938d1da065f075a9f17f5a2d420f2d",
+      "parts": [
+        {
+          "path": "v3.15.30/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "fbc929f50aa5804e2a89b71dc80115c4214e4a4db2139f8a5833b52610c1fd35"
+        },
+        {
+          "path": "v3.15.30/Mon-Navigateur-Windows.zip.002",
+          "size": 41146328,
+          "sha256": "22fe4a1ea77f088a8a6f7c188c4b85da141721e1a693924ae60d2c65a71af60e"
+        }
+      ]
+    },
+    {
       "version": "3.15.29",
       "date": "2026-12-28",
       "commit": "8b68565224c9bc6b0f9ef0210c855f99b1ebf172",
@@ -92,25 +111,6 @@
           "path": "v3.15.25/Mon-Navigateur-Windows.zip.002",
           "size": 41144136,
           "sha256": "92c350b729a9d40a968958252b323cacb05538fd3582dc9d1d030c94a48697b4"
-        }
-      ]
-    },
-    {
-      "version": "3.15.24",
-      "date": "2026-12-17",
-      "commit": "1c331dc7481e4b403e138ccff6b99344d7eb3a06",
-      "notes": "Alias e-mail (propriétaire) : tu peux choisir le nom de l’alias, par exemple admin@monts-taxi.com, au lieu d’un nom au hasard.",
-      "sha256": "01ecaec37b5481fc7430546a67e8ae112e68f2df2f014c60991970d84677ccbc",
-      "parts": [
-        {
-          "path": "v3.15.24/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "7aa38078a5a652c737a6bf8287adea261a7bc6c8dd95e47b7f57b4bf8a30e660"
-        },
-        {
-          "path": "v3.15.24/Mon-Navigateur-Windows.zip.002",
-          "size": 41143985,
-          "sha256": "972cfb8f07986e09705ead943b9b728044e42b6cbaf61a8ea978a832769485ee"
         }
       ]
     }

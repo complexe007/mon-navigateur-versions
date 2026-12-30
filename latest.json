@@ -1,17 +1,17 @@
 {
-  "version": "3.15.30",
-  "notes": "Zoom comme dans Chrome : Ctrl + molette, Ctrl+plus, Ctrl+moins, Ctrl+0. Le zoom est retenu pour chaque site, et un petit bouton (ex. : 80 %) dans la barre d'adresse remet à 100 %.",
-  "sha256": "39f4e570af4a19cf105b5027238a2b5608938d1da065f075a9f17f5a2d420f2d",
+  "version": "3.15.31",
+  "notes": "Alias e-mail : une case « Pour quel site ? » permet d'écrire le nom que tu veux (ex. : Google Play). Elle est remplie avec le site de la page ouverte, et tu peux créer un alias même depuis l'Accueil.",
+  "sha256": "50f0bb933bf71552dfcfb76b1ebfdeccd691fc295f8c0b97edcb487d8b82765a",
   "parts": [
     {
-      "path": "v3.15.30/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.31/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "fbc929f50aa5804e2a89b71dc80115c4214e4a4db2139f8a5833b52610c1fd35"
+      "sha256": "c2595c9b49fe57cc68eb8e595b9b10fd03fe3f9128d46e10e924b4c77e8317bf"
     },
     {
-      "path": "v3.15.30/Mon-Navigateur-Windows.zip.002",
-      "size": 41146328,
-      "sha256": "22fe4a1ea77f088a8a6f7c188c4b85da141721e1a693924ae60d2c65a71af60e"
+      "path": "v3.15.31/Mon-Navigateur-Windows.zip.002",
+      "size": 41146485,
+      "sha256": "6a3bd9141dea30fab624a54bb366e0f6fb9e6b9c4569f9406cb48f4bb0c54078"
     }
   ]
 }
