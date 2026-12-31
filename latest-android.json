@@ -1,8 +1,8 @@
 {
-  "version": "1.2.35",
-  "versionCode": 38,
-  "notes": "Les fichiers .torrent se téléchargent de nouveau sur les sites protégés par Cloudflare (c411, etc.).",
-  "size": 3928515,
-  "sha256": "816c95d802e72773f189f01c26fc1886a91499ba770cfa7280468c92cf51a0b1",
-  "path": "android/v1.2.35/Mon-Navigateur.apk"
+  "version": "1.2.36",
+  "versionCode": 39,
+  "notes": "Les alias e-mail sont maintenant réservés au propriétaire du serveur. Pour les autres, ils sont offerts dans l'appli Mes Alias.",
+  "size": 3928899,
+  "sha256": "16db758eca2a9ab457a19c6870a666c85347b861ef650a15a123aa064a8c2e52",
+  "path": "android/v1.2.36/Mon-Navigateur.apk"
 }

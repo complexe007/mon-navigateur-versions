@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.31",
+      "date": "2026-12-30",
+      "commit": "6c36cbf5162a786d43baf3c491d99fae0d755bfd",
+      "notes": "Alias e-mail : une case « Pour quel site ? » permet d'écrire le nom que tu veux (ex. : Google Play). Elle est remplie avec le site de la page ouverte, et tu peux créer un alias même depuis l'Accueil.",
+      "sha256": "50f0bb933bf71552dfcfb76b1ebfdeccd691fc295f8c0b97edcb487d8b82765a",
+      "parts": [
+        {
+          "path": "v3.15.31/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "c2595c9b49fe57cc68eb8e595b9b10fd03fe3f9128d46e10e924b4c77e8317bf"
+        },
+        {
+          "path": "v3.15.31/Mon-Navigateur-Windows.zip.002",
+          "size": 41146485,
+          "sha256": "6a3bd9141dea30fab624a54bb366e0f6fb9e6b9c4569f9406cb48f4bb0c54078"
+        }
+      ]
+    },
+    {
       "version": "3.15.30",
       "date": "2026-12-28",
       "commit": "58342475a9aa47870498d40c75b284ffc1fe85b3",
@@ -92,25 +111,6 @@
           "path": "v3.15.26/Mon-Navigateur-Windows.zip.002",
           "size": 41144510,
           "sha256": "b223780d8849b654e9f719e1635b53fec6d74fbbe33f4caddbfa24b496edad03"
-        }
-      ]
-    },
-    {
-      "version": "3.15.25",
-      "date": "2026-12-18",
-      "commit": "2505b98a87b8b79e1c03444d0f75301755f461f0",
-      "notes": "Synchronisation : lien « Mot de passe perdu ? » dans la fenêtre de connexion. Il ouvre une page qui t’envoie un e-mail pour choisir un nouveau mot de passe.",
-      "sha256": "f872c96b4e5e265efe39482b780e5093b522f248a50fd2d6a63d24c5cdc5383c",
-      "parts": [
-        {
-          "path": "v3.15.25/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "a508521dca945c794e01a11dc7c761d01a9f36075dc7ebcbf2cf8ebb87f07656"
-        },
-        {
-          "path": "v3.15.25/Mon-Navigateur-Windows.zip.002",
-          "size": 41144136,
-          "sha256": "92c350b729a9d40a968958252b323cacb05538fd3582dc9d1d030c94a48697b4"
         }
       ]
     }

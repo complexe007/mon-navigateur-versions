@@ -1,17 +1,17 @@
 {
-  "version": "3.15.31",
-  "notes": "Alias e-mail : une case « Pour quel site ? » permet d'écrire le nom que tu veux (ex. : Google Play). Elle est remplie avec le site de la page ouverte, et tu peux créer un alias même depuis l'Accueil.",
-  "sha256": "50f0bb933bf71552dfcfb76b1ebfdeccd691fc295f8c0b97edcb487d8b82765a",
+  "version": "3.15.32",
+  "notes": "Les alias e-mail sont maintenant réservés au propriétaire du serveur. Pour les autres, ils sont offerts dans l'appli Mes Alias.",
+  "sha256": "5bc6409c8b608c3d24a8966acfe62cd52e76c28221e18afe126fa03eeb8ff532",
   "parts": [
     {
-      "path": "v3.15.31/Mon-Navigateur-Windows.zip.001",
+      "path": "v3.15.32/Mon-Navigateur-Windows.zip.001",
       "size": 94371840,
-      "sha256": "c2595c9b49fe57cc68eb8e595b9b10fd03fe3f9128d46e10e924b4c77e8317bf"
+      "sha256": "fa748846e124c29bf82e541c7829d2ff47f9c9e9d8839c1947c112d5338cb03a"
     },
     {
-      "path": "v3.15.31/Mon-Navigateur-Windows.zip.002",
-      "size": 41146485,
-      "sha256": "6a3bd9141dea30fab624a54bb366e0f6fb9e6b9c4569f9406cb48f4bb0c54078"
+      "path": "v3.15.32/Mon-Navigateur-Windows.zip.002",
+      "size": 41146701,
+      "sha256": "5e841057bfd4d4ef173b0a83a99e487b884bb87e65a448ab60b258111e5113ec"
     }
   ]
 }
