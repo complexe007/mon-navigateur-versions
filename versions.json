@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "3.15.32",
+      "date": "2026-12-31",
+      "commit": "0011b2ec495b1d5752c6097dd828a1d34d5efc06",
+      "notes": "Les alias e-mail sont maintenant réservés au propriétaire du serveur. Pour les autres, ils sont offerts dans l'appli Mes Alias.",
+      "sha256": "5bc6409c8b608c3d24a8966acfe62cd52e76c28221e18afe126fa03eeb8ff532",
+      "parts": [
+        {
+          "path": "v3.15.32/Mon-Navigateur-Windows.zip.001",
+          "size": 94371840,
+          "sha256": "fa748846e124c29bf82e541c7829d2ff47f9c9e9d8839c1947c112d5338cb03a"
+        },
+        {
+          "path": "v3.15.32/Mon-Navigateur-Windows.zip.002",
+          "size": 41146701,
+          "sha256": "5e841057bfd4d4ef173b0a83a99e487b884bb87e65a448ab60b258111e5113ec"
+        }
+      ]
+    },
+    {
       "version": "3.15.31",
       "date": "2026-12-30",
       "commit": "6c36cbf5162a786d43baf3c491d99fae0d755bfd",
@@ -92,25 +111,6 @@
           "path": "v3.15.27/Mon-Navigateur-Windows.zip.002",
           "size": 41144596,
           "sha256": "bb4fcdfaeb227cfca9502bc664d74edb9cfba1ec3622911be00e458c4383b2cf"
-        }
-      ]
-    },
-    {
-      "version": "3.15.26",
-      "date": "2026-12-20",
-      "commit": "2f5d483be883ce3387715ac212dc894fcd384938",
-      "notes": "La vérification Cloudflare « Je suis humain » passe mieux : le bloqueur de pubs ne touche plus à la vérification, et l'onglet n'est plus mis en pause pendant qu'elle se fait.",
-      "sha256": "3c27649f65b8e4c2d687dd8ee8588355e983ca6186478997045e5be49247a3cf",
-      "parts": [
-        {
-          "path": "v3.15.26/Mon-Navigateur-Windows.zip.001",
-          "size": 94371840,
-          "sha256": "e5e8a1cf6f4a6c3bc5cdd984c0f9277e8b22ffe24c3e5ab2bd4dd8d49b986ce0"
-        },
-        {
-          "path": "v3.15.26/Mon-Navigateur-Windows.zip.002",
-          "size": 41144510,
-          "sha256": "b223780d8849b654e9f719e1635b53fec6d74fbbe33f4caddbfa24b496edad03"
         }
       ]
     }
